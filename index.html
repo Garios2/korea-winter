@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f9f8f3">
 <meta name="description" content="2027 年 1 月 2 日至 6 日，北京首都出发。首尔老街、冬季庆典、釜山海岸与当地海鲜的五日旅行手帖。">
-<title>首尔到釜山 · 冬日旅行手帖</title>
+<title>萌杰博原 · 首尔到釜山的五日冬游</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='15' r='12' fill='%23ec683d'/%3E%3Cpath d='M0 26 Q8 18 18 25 T36 23 M0 33 Q8 25 18 32 T36 30' fill='none' stroke='%23196058' stroke-width='4'/%3E%3C/svg%3E">
 <style>
 :root{--bg:#faf9f4;--paper:#fffefa;--ink:#173e3c;--txt:#38504d;--muted:#5d706b;--line:#dedfd5;--green:#145950;--light:#e8f2eb;--red:#c34c28;--sand:#fbeddc;--serif:'Songti SC','STSong','Noto Serif CJK SC',SimSun,serif;--mono:'SFMono-Regular',Consolas,monospace;--shadow:0 4px 15px #173e3c05}
@@ -184,10 +184,57 @@ footer .flex{flex-wrap:wrap}
 @media(max-width:530px){.intro p{font-size:1.3em}.meta{font-size:1.28em;line-height:1.6}.hero:before{background:linear-gradient(126deg,#fdf3de 6%,#fdf3deee 38%,#fdf3dea0 53%,transparent 67%)}.map .marker span{font-size:11px}.daybody .sub{font-size:12px}.daybody h2{font-size:23px}.daybody .switch{margin-block:1px 3px}.maphead{padding:10px 16px}}
 @media(max-width:780px){.hero:before{z-index:0;pointer-events:none}.intro{z-index:1}.hero img{object-position:88% center}.hero:before{background:radial-gradient(ellipse 79% 101% at 22% 23%,#f9f2dcfa 9%,#f9f2dcea 37%,#f9f2dcb8 52%,transparent 78%)}}
 @media(max-width:530px){.hero img{object-position:91% center}.intro{top:8%}.intro p{display:none}.hero:before{background:radial-gradient(ellipse 69% 86% at 19% 18%,#faf3df 10%,#faf3dff5 42%,#faf3dfc9 56%,transparent 83%)}.meta{font-size:1.31em;font-weight:650;margin-top:.6em}.kicker{font-size:1em}h1{font-size:4.4em}.map .marker span{font-size:11px}.map .marker.down span{top:23px}}
+.guidepage .headline{align-items:center;margin-bottom:19px}.guidepage .headline .actions{margin:0;gap:10px}.planoptions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.planbtn{text-align:left;background:var(--paper);color:var(--ink);padding:19px 22px 17px;border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;line-height:1.55;box-shadow:var(--shadow);transition:background .18s,border-color .18s,color .18s}
+.planbtn:hover{border-color:#549488}.pmeta{display:flex;align-items:center;gap:9px;width:100%;font-size:13px;font-weight:560;color:#55716a}
+.pmeta .i{color:var(--red);width:22px;height:22px}.pmeta b{font:700 15px var(--mono);border-right:1px solid #b6c8bc;padding-right:10px;color:inherit}
+.pmeta i{width:17px;height:17px;border-radius:50%;border:1px solid #9cb1ac;margin-left:auto}
+.planbtn strong{font:800 24px/1.5 var(--serif);margin:10px 0 4px;letter-spacing:.03em}
+.pintro{font-size:14px;color:var(--txt);margin-bottom:13px}.pcost{display:block;margin-top:auto;font-size:12px;font-weight:600;color:var(--red)}
+.planbtn[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}.planbtn[aria-pressed=true] .pmeta,.planbtn[aria-pressed=true] .pintro{color:#e3f0e5}
+.planbtn[aria-pressed=true] .pmeta .i,.planbtn[aria-pressed=true] .pcost{color:#ffd59e}.planbtn[aria-pressed=true] i{background:#ffd59e;box-shadow:inset 0 0 0 3px var(--green);border-color:#ffd59e}
+#scheme{margin-top:17px}.summary-line,.planfoot,.quick,.ideafoot,.filterrow,.filterset,.matching,.foodshort,.subset,#basket,.tags{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.summary-line{padding:15px 22px;background:#e9f0e5;gap:11px 20px}.summary-line p{flex:1;font-size:14px;line-height:1.65}.summary-line b,.summary-line button{flex:none}
+.planrows{margin:0;padding:0 22px;list-style:none}
+.planrows li{display:grid;grid-template-columns:87px 1fr auto;gap:16px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px;color:var(--txt)}
+.planrows li div{font-size:13px;white-space:nowrap;color:var(--muted)}.planrows li b{font:bold 14px var(--mono);margin-right:5px;color:var(--red)}
+.planfoot{padding:11px 22px;justify-content:space-between}.guidepage{padding-bottom:14px}
+#library,#finder{scroll-margin-top:86px}#library>.headline{margin-bottom:15px;align-items:center}.quick{gap:9px}.quick button{background:#fffefa;border-color:#d2d9d0}.quick .i{width:15px;color:var(--red)}.quick button:hover,.foodshort button:hover{background:var(--light)}
+.sourceline{color:var(--muted);margin:16px 0 22px;padding:12px 16px;border-left:3px solid #dc9468;background:#f4f1e6;font-size:13px}.sourceline details{display:inline-block;font-size:13px;margin:0 0 0 5px}.sourceline details[open]{display:block;margin:7px 0 0}.sourceline details p{background:none;padding:0}
+#finder .filterrow{justify-content:space-between;gap:11px;font-size:14px;padding-bottom:13px;border-bottom:1px solid var(--line)}.filterset{gap:5px}.filterset button,.matching button,.subset button{font-size:13px;font-weight:550;border-radius:22px;padding:7px 12px;color:var(--txt);white-space:nowrap}
+.filterset:first-child{background:#eeeee5;border-radius:28px;padding:3px;gap:2px}.filterset:first-child button{padding:5px 13px}.filterset:first-child button[aria-pressed=true]{color:var(--green);background:white;box-shadow:0 1px 4px #23483e13}
+.filterset button:hover,.matching button:hover,.subset button,.ideafoot button[data-pick]:hover{background:var(--light)}
+.filterset button[aria-pressed=true],.matching button[aria-pressed=true],.ideafoot button[data-pick][aria-pressed=true]{background:var(--green);color:#fff}
+.subset{margin-bottom:14px;justify-content:space-between}.subset button{color:var(--green)}
+.matching{margin:11px 0;font-size:13px;color:var(--muted)}.matching b{color:var(--ink);font-size:15px}.matching button{margin-left:auto;padding:5px 10px;border:1px solid #bed1c3}
+.tags{gap:6px;margin:10px 0 14px}.tags .tag{flex:0 1 auto}.idea{display:flex;flex-direction:column;min-width:0}.ideas{align-items:stretch}.idea .item-head{gap:8px}.idea .over{letter-spacing:1px}.idea .i{flex-shrink:0}
+.pros{display:grid;grid-template-columns:auto 1fr;gap:7px 11px;font-size:14px;line-height:1.65}.pros p{margin:0}.pros b{color:var(--green)}.pros b:nth-of-type(2){color:#b6552d}
+.voices,.tablenote{background:#f3f3ea;padding:10px 13px;border-radius:10px;font-size:13px;color:#415a56;margin-top:14px;line-height:1.7}.voices b,.tablenote b{color:var(--ink)}.voices b{margin-right:5px}.idea details{margin:10px 0 6px}.idea details p{margin-bottom:0}
+.refs{margin-top:auto}.refs .actions{margin-top:4px;gap:2px 13px}.refs .small-link,.pairrow .small-link{font-size:12px;color:#476662;font-weight:550}.refs .small-link:hover,.pairrow .small-link:hover{color:var(--red)}.refs .i{width:13px}
+.ideafoot{margin-top:12px;border-top:1px solid var(--line);padding-top:13px;gap:13px}.ideafoot button[data-pick]{margin-left:auto;font-size:13px;font-weight:600;padding:5px 10px;border-radius:24px;border:1px solid #94aba3}
+#basket{position:sticky;bottom:12px;z-index:5;margin:10px auto 0;max-width:690px;padding:10px 15px;background:#123f3c;color:#fff;border-radius:15px;box-shadow:0 8px 24px #0e2f3830;flex-wrap:nowrap;font-size:14px}
+#basket span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#basket button,#basket b{flex-shrink:0}#basket .go{background:var(--sand);color:var(--green)}
+#compare{max-width:min(94vw,880px);max-height:88dvh;padding:0 22px 22px;overscroll-behavior:contain}#compare .heading{margin-top:16px}
+.pairnames,.pairrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.pairnames{position:sticky;top:0;background:var(--paper);padding:13px 0;line-height:1.45}.pairnames b{padding:9px 13px;background:var(--light);border-radius:8px}.pairnames b+b{background:var(--sand)}.pairlabel{color:var(--red);font-size:13px;font-weight:650;border-top:1px solid var(--line);padding-top:8px}.pairrow{margin:4px 0 14px;font-size:14px;color:var(--txt);line-height:1.65}.pairrow>div{padding-right:10px;overflow-wrap:anywhere}.pairrow .actions{margin-top:0;gap:3px 12px}.verdict{font-size:14px;margin:10px 0 0}.foodshort,.stay-compare{border-radius:14px;margin:0 0 18px;padding:12px 18px;background:#f0f0e6;font-size:14px}.foodshort .pill{padding-block:5px;background:var(--paper)}.foodshort .i{width:15px}.stay-compare p+p{margin-top:6px}
+@media(max-width:1120px){.menu{gap:17px}.brand{font-size:19px;gap:6px}.navbtn{font-size:14px}.act{padding:8px 10px}.planbtn{padding:15px 16px}.pmeta{font-size:12px}.planoptions{gap:12px}.summary-line p{flex-basis:100%;order:3}.summary-line{justify-content:space-between;gap:4px}.filterset button{padding:6px 9px}}
+@media(max-width:920px) and (min-width:781px){.menu{gap:10px}.navbtn{font-size:13px}.brand{font-size:17px}.brand svg{width:30px}.act{font-size:13px}.header .flex{gap:6px}.guidepage .headline .actions{margin-top:0}.planrows li{gap:9px}.ideafoot{gap:7px}.pmeta{gap:6px}}
+@media(max-width:780px){
+.menu{gap:0}.planoptions{grid-template-columns:1fr;gap:9px}.planbtn{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 8px;padding:13px 16px;border-radius:13px}
+.pmeta{grid-column:2;grid-row:1;gap:6px}.planbtn strong{grid-column:1;grid-row:1;font-size:20px;margin:0}.pmeta .i{display:none}.pintro{grid-column:span 2;margin:0;font-size:13px}.pcost{display:none}.pmeta i{height:14px;width:14px}.pmeta b{padding-right:6px;font-size:13px}.guidepage .headline .actions{gap:8px}
+#scheme{margin-top:12px}.summary-line{padding:12px 15px}.planrows{padding:0 15px}.planrows li{grid-template-columns:1fr auto;gap:3px;padding:9px 0}.planrows li>span{grid-row:2;grid-column:span 2}.planfoot{padding:12px 15px;gap:4px}.planfoot .dim{font-size:12px}
+#library,#finder{scroll-margin-top:100px}.quick{gap:7px}.quick button{padding:6px 9px;font-size:12px}.sourceline{margin:14px 0;padding:10px 12px}.filterset{gap:3px}.filterset button{padding:6px 10px}.filterset:first-child button{padding:6px 15px}.foodshort{gap:6px}.foodshort b{flex-basis:100%}.foodshort .pill{font-size:12px;padding:5px 8px}
+.grid:not(.long) .picks{order:6}.grid:not(.long) .next{order:7}#basket{font-size:13px}.ideafoot{gap:12px}.ideafoot button[data-pick]{padding:6px 9px}
+}
+@media(max-width:530px){.navbtn{font-size:clamp(11px,3.2vw,14px);padding:0}.guidepage .sub{line-height:1.6}.guidepage .headline{gap:12px}.ideafoot{gap:10px}.pairnames,.pairrow{gap:12px}.pairnames b{font-size:14px;padding:8px}.pairrow{font-size:13px}.pairrow>div{padding:0}#compare{padding:0 13px 15px}.matching{gap:5px}.matching span{font-size:12px}.matching button{font-size:12px}.pmeta{font-size:11px}.pmeta i{margin-left:2px}.planbtn strong{font-size:19px}.planbtn{padding:12px 13px}.pintro{line-height:1.6}.idea .over{font-size:11px}.pmeta b{font-size:12px}.subset b{font-size:14px}}
+@media(max-width:370px){.pmeta i,.matching span{display:none}.planbtn strong{font-size:17px}.pmeta{font-size:11px}.ideafoot{gap:7px}.navbtn{font-size:10.8px}.menu{column-gap:4px}.ideafoot button[data-pick]{padding-inline:7px}.planbtn{padding:10px}.planbtn .pintro{font-size:12px}}
+
+@media(max-width:370px){.daybody h2{font-size:20px}.daybody .sub{font-size:11px}}
+#basket {bottom:max(12px,env(safe-area-inset-bottom))}
+
 </style></head>
 <body>
 <header><div class="wrap flex">
-<button class="brand" data-nav="day1" aria-label="萌杰博原，回到第一天"><svg viewBox="0 0 44 44" aria-hidden="true"><clipPath id="logo"><circle cx="22" cy="22" r="21"/></clipPath><g clip-path="url(#logo)"><circle cx="22" cy="16" r="15" fill="#e96b41"/><path d="M0 23Q10 16 22 22T44 21V48H0" fill="#145950" stroke="#faf9f4" stroke-width="2.4"/><path d="M-1 30Q10 23 22 29T45 28M-1 37Q10 30 22 36T45 35" fill="none" stroke="#faf9f4" stroke-width="2.5"/></g></svg>萌杰博原</button>
+<button class="brand" data-nav="guide" aria-label="萌杰博原，回到路线总览"><svg viewBox="0 0 44 44" aria-hidden="true"><clipPath id="logo"><circle cx="22" cy="22" r="21"/></clipPath><g clip-path="url(#logo)"><circle cx="22" cy="16" r="15" fill="#e96b41"/><path d="M0 23Q10 16 22 22T44 21V48H0" fill="#145950" stroke="#faf9f4" stroke-width="2.4"/><path d="M-1 30Q10 23 22 29T45 28M-1 37Q10 30 22 36T45 35" fill="none" stroke="#faf9f4" stroke-width="2.5"/></g></svg>萌杰博原</button>
 <nav class="menu" aria-label="旅行指南"></nav>
 <button class="act" id="check"></button>
 </div></header>
@@ -199,8 +246,9 @@ footer .flex{flex-wrap:wrap}
 <p>老街寻味，沿着冬日海岸慢走</p><div class="meta"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>2027.01.02 — 01.06<b></b>5 天 4 夜<b></b>4 人</div></div>
 </section>
 <main id="content"></main>
-<footer><div class="flex"><span>资料查阅于 2026.12.17　·　时间均为当地时间，韩国比北京快 1 小时</span><button class="small-link" id="offline">保存离线手帖 ↓</button></div></footer>
+<footer><div class="flex"><span>资料查阅于 2026.12.17　·　时间均为当地时间，韩国比北京快 1 小时</span><button class="small-link" id="offline">保存离线攻略 ↓</button></div></footer>
 </div>
+<dialog id="compare" aria-labelledby="compare-title"></dialog>
 <dialog id="checklist" aria-labelledby="listtitle"></dialog>
 <div id="toast" role="status" hidden></div>
 <script>
@@ -262,13 +310,25 @@ const eats=[
 ['高麻鳕鱼汤','고마대구탕','周二熟食备选','완도산 전복 대구탕','完岛鲍鱼鳕鱼汤','约 ₩22,000 / 人','熟食路线。普通鳕鱼汤约 ₩14,000，一碗就够。吃完沿广安海边路朝门牌号增加的方向走约 300 米，到酒吧楼下。','冬季建议 18:00 左右去 · 051-626-3330','부산 수영구 광안해변로 127',12936607,'food'],
 ['SOL Taphouse','솔탭하우스','周二夜景','생맥주, 치즈 피자 한 조각','精酿和单片芝士披萨','披萨 ₩7,000 · 酒款另计','四楼临海窗位能看广安大桥。韩国食评 Polle 查阅时有 21 人推荐、18 人给好评、1 人给差评。口碑集中在景色和精酿，酒价偏高，先看黑板。','周二按 17:00–24:00 安排 · 窗位不保证','부산 수영구 광안해변로 153 4층',38269110,'glass']
 ]
+const tableTimes=[
+ ['30–40 分 · 约 ₩24,000','想去掉生蛋黄就先说一声，落地晚可整段跳过。'],
+ ['45–60 分 · 两盘加蛋卷 ₩72,000','周六赶看灯，17:00 到店。若吃到 18:15，压缩市集时间。'],
+ ['25–40 分 · 约 ₩44,000','味道清淡，适合早饭。有甲壳类过敏者先确认汤底和虾酱。'],
+ ['45–60 分 · 约 ₩56,000','适合不吃生鱼的同伴。吃完就去广场，最迟 13:20 离桌。'],
+ ['75–100 分 · 三盘约 ₩69,000','Polle 3.9 分，114 推荐、116 好评、8 一般、16 不喜欢。特色海产多，海螺评价有分歧。不能订位。'],
+ ['约 60 分 · 两锅约 ₩56,000','冷天围炉、补主食，少了海鲜。先看四人等位时间再从阶梯家离开。'],
+ ['45–60 分 · 四份汤 ₩88,000','想走长林浦口，要在 13:00 前结账，改乘出租车到起点。'],
+ ['约 90 分 · 套餐 ₩155,600','明码标价适合提前订，海景留给饭后。想吃厚切可以换民乐的巷子店。'],
+ ['40–60 分 · 约 ₩56,000–88,000','想看桥又不吃生鱼时最顺路，四人点普通汤比鲍鱼版省 ₩32,000。'],
+ ['60–90 分 · 四片 ₩28,000 加酒水','想边聊边配韩式下酒菜可换广安夜行。若想省钱就饭后看桥，海边散步免费。']
+]
 const filters=['全部','首尔','釜山','四人分享']
 const phrases=[['今天有什么当季海鲜？','오늘 제철 해산물은 뭐가 있어요?'],['四个人有位吗？','네 명 자리 있나요?'],['请做得不太辣。','덜 맵게 해 주세요.'],['请帮我彻底煮熟。','완전히 익혀 주세요.'],['含加工费和座位费一共多少？','손질비와 상차림비까지 전부 얼마예요?'],['有能看到大桥的窗边位吗？','광안대교가 보이는 창가 자리 있나요?']]
 function food(filter=0){
-return '<section class="page"><div class="headline">'+desc('LOCAL TABLE','这一路，靠海吃饭','点菜价为查阅时参考。年初可能临时休息，出门前点店铺地图看当天公告。')+'<div class="switch">'+list(filters.map((f,i)=>'<button data-filter="'+i+'" aria-pressed="'+(filter===i)+'">'+f+'</button>'))+'</div></div><div class="tiles">'+list(eats.map(([name,ko,day,dish,zh,price,txt,hours,address,id,ico],i)=>{
+return '<section class="page"><div class="headline">'+desc('LOCAL TABLE','这一路，靠海吃饭','点菜价为查阅时参考。年初可能临时休息，出门前点店铺地图看当天公告。')+'<div class="switch">'+list(filters.map((f,i)=>'<button data-filter="'+i+'" aria-pressed="'+(filter===i)+'">'+f+'</button>'))+'</div></div><div class="foodshort"><b>今晚吃什么</b>'+showIdeas('首尔三家海鲜','eel galchi stairs')+showIdeas('釜山三种鰤鱼','yellow thick thin')+showIdeas('三家桥景酒吧','sol night wine')+'</div><div class="tiles">'+list(eats.map(([name,ko,day,dish,zh,price,txt,hours,address,id,ico],i)=>{
 if(filter===1&&i>5||filter===2&&i<6||filter===3&&![1,4,5,7,9].includes(i))return ''
 let srcLink=i===0?link('老茶房介绍','https://korean.visitseoul.net/area/EuljI-Tea-House-kr/KOP025376'):i===1?link('百年老店','https://korean.visitseoul.net/restaurants/백년가게-풍남골뱅이/KOP042306'):i===7?link('预约与菜单','https://app.catchtable.co.kr/ct/shop/gmamulhoe'):i===9?link('Polle 食评','https://polle.com/place/5zpRDv/솔탭하우스'):i===4?link('Polle 食评','https://polle.com/place/11JeDN/서촌%20계단집'):''
-return '<article class="card box"><div class="item-head"><div><div class="over">'+(i<6?'首尔':'釜山')+' · '+day+'</div><h3>'+name+'</h3></div>'+icon(ico)+'</div><div class="kor" lang="ko">'+ko+'</div>'+tag(zh,'cool')+' '+tag(price)+'<p>'+txt+'</p><div class="info"><div>'+dish+'　'+copy(dish,'复制菜名')+'</div><div>'+hours+'</div><div>'+address+'</div></div>'+actions(maplink(ko,id),copy(ko,'复制店名'),srcLink)+'</article>'
+return '<article class="card box"><div class="item-head"><div><div class="over">'+(i<6?'首尔':'釜山')+' · '+day+'</div><h3>'+name+'</h3></div>'+icon(ico)+'</div><div class="kor" lang="ko">'+ko+'</div>'+tag(zh,'cool')+' '+tag(price)+'<p>'+txt+'</p><div class="tablenote"><b>四人 · '+tableTimes[i][0]+'</b><br>'+tableTimes[i][1]+'</div><div class="info"><div>'+dish+'　'+copy(dish,'复制菜名')+'</div><div>'+hours+'</div><div>'+address+'</div></div>'+actions(maplink(ko,id),copy(ko,'复制店名'),srcLink,i===9?link('查询订位','https://app.catchtable.co.kr/ct/shop/soltaphouse'):'')+'</article>'
 }))+'</div><div class="card box block"><h3>把这句给店员看</h3><div class="phrases">'+list(phrases.map(([a,b])=>'<button class="mini" data-copy="'+b+'"><span><small>'+a+'</small>'+b+'</span>'+icon('copy')+'</button>'))+'</div></div></section>'
 }
 
@@ -276,9 +336,10 @@ const saha='https://www.saha.go.kr/tour/contents.do?mId='
 Object.assign(src,{cape:saha+'0101040000',hours:saha+'0301010000',beach:saha+'0101030000',trail:saha+'0103000000',trans:saha+'0601030000'})
 const foodlink=i=>maplink(eats[i][1],eats[i][9],eats[i][1])
 const stop=(time,ico,name,body,links=[],badge='',extra='')=>({time,ico,name,body,links,badge,extra})
-const dinner=stop('17:00','fish','丰南海螺，先拌葱丝再加面','乙支路 3 街站 11 号口走约 1 分钟。四人先点两盘辣拌海螺、细面和一个鸡蛋卷。海螺加蛋卷约 ₩72,000，面另计。店里周日休。',[foodlink(1),copy('골뱅이무침 두 개, 소면사리 하나, 계란말이 하나 주세요.','复制点单句'),next('food','看菜单','small-link')],'周日休息',details('有人不吃辣怎么办','改去光化门站附近的正白渔家，点一人份窑烤青花鱼，约 ₩13,000。吃完从清溪广场沿河向东走到三一桥。 '+foodlink(3)))
-const lights=stop('18:15','star','从三一桥倒着读首尔','从店里往北走到三一桥，沿清溪川向西，约 1.2 公里走到清溪广场。找一找旧电视、香蕉牛奶和勤政殿造型的灯。留 45–60 分钟拍照，拥挤时服从现场单向引导。',[maplink('서울 청계천 삼일교'),link('灯区导览',src.lantern),link('官方时间',src.winter+'#festival-4')],'首尔彩灯节')
-const tower=stop('19:30','gate','从市集走到光化门投影前','清溪广场出发，向北步行到光化门广场南侧市集，买一串热鱼糕暖手。再往北看门楼光影，20:30 左右往景福宫站方向走，短程打车回西村。',[maplink('광화문광장'),link('光影与市集',src.winter)],'官方活动',details('这晚的营业时间','市集至 1 月 10 日，周六 17:30–22:30。光化门投影至 1 月 10 日，清溪川彩灯至 1 月 31 日，两者的公布时段均为 18:00–23:00。若赶上限流，只保留灯展。'))
+const dinner=stop('17:00','fish','丰南海螺，先拌葱丝再加面','乙支路 3 街站 11 号口走约 1 分钟。四人先点两盘辣拌海螺、细面和一个鸡蛋卷。海螺加蛋卷约 ₩72,000，面另计。店里周日休。',[foodlink(1),copy('골뱅이무침 두 개, 소면사리 하나, 계란말이 하나 주세요.','复制点单句'),next('food','看菜单','small-link')],'周日休息',details('有人不吃辣怎么办','改去光化门站附近的正白渔家，点一人份窑烤青花鱼，约 ₩13,000。吃完步行到光化门广场，晚到的话直接去清溪广场。 '+foodlink(3)))
+const tower=stop('18:15','gate','先看光化门投影，再逛冬季市集','17:45 左右离店，乙支路 3 街站乘 3 号线三站到景福宫站，经 6 号口步行到光化门。先看门楼投影，再沿广场向南逛市集。19:00 左右继续南行去清溪广场。',[maplink('광화문광장'),link('光影与市集',src.winter)],'官方活动',details('这晚的营业时间','市集至 1 月 10 日，周六 17:30–22:30。光化门投影至 1 月 10 日，清溪川彩灯至 1 月 31 日，两者的公布时段均为 18:00–23:00。晚饭吃到 18:15 以后就缩短市集停留。'))
+const lights=stop('19:15','star','从清溪广场顺流走到三一桥','从清溪广场向东走约 1.2 公里，找旧电视、香蕉牛奶和勤政殿造型的灯。留 45–60 分钟拍照。入口若要排 20 分钟以上，就留在岸上，沿街走到桥面俯看。',[maplink('청계광장',0,'清溪广场'),maplink('서울 청계천 삼일교',0,'三一桥'),link('灯区导览',src.lantern),link('官方时间',src.winter+'#festival-4')],'首尔彩灯节',details('会限制行走方向吗','小红书上有游客提到开幕夜曾实行单向限流。1 月 2 日的入口和方向看现场指示，遇围挡就从岸上绕行。'))
+const backToSeochon=stop('20:30','bed','三一桥收尾，经钟路 3 街回西村','过桥到北岸，往东北步行约 10 分钟到钟路 3 街站 종로3가역，搭 3 号线往大化方向两站到景福宫站，再步行或短程打车回西村。',[maplink('종로3가역 3호선',0,'钟路 3 街站'),maplink('경복궁역',0,'景福宫站')])
 const rail=stop('12:50','train','机场铁路进城，放下行李','在仁川 T1 地下一层交通中心看下一班 AREX。直达车约 43 分钟，首尔站换大车或两辆车去西村，预计 14:15–15:15 抵达。若房东不能提前接箱，先在首尔站吃午餐，14:30 再叫车，15:00 后入住。',[link('AREX 时刻表',src.express),next('stay','看住处','small-link')],'',details('等直达车还是坐普通车','直达席预算 ₩13,000，单独买票。周六可参考 12:58 和 13:33 两班。下一班还要等 20 分钟以上时，普通车约 1 小时到首尔站。四张直达票合计约 ₩52,000，可比较机场大车直送报价。'))
 const tea=stop('16:00','coffee','钻进印刷巷，喝杯双和茶','放好行李后从景福宫站坐 3 号线三站到乙支路 3 街，沿水标路绕一小圈，看看金属招牌、纸铺和老印厂的门面。乙支路 3 街站 10 号口附近上二楼，乙支茶房的 쌍화차 约 ₩6,000。',[foodlink(0),link('首尔旅游局','https://korean.visitseoul.net/area/EuljI-Tea-House-kr/KOP025376')])
 const soup=stop('08:15','food','用一碗干明太鱼汤开场','从西村打车约 15–25 分钟到武桥洞。老店一碗 북어해장국 约 ₩11,000，先尝原汤，再加一点虾酱。吃完穿过首尔广场去德寿宫。',[foodlink(2),copy('북어해장국 네 그릇 주세요.','复制点单句')])
@@ -287,24 +348,25 @@ const lunch=stop('12:00','fish','在避马巷吃窑烤鲅鱼','去钟路 19 号�
 const hanbok=stop('14:00','star','光化门草坪的韩服走秀','13:35 先到广场草坪区找观赏位置。官方活动只排在这天下午。想亲自上台需留意单独报名，能否入场及围观区域以现场为准。',[maplink('광화문광장 잔디마당'),link('官方中文日程',src.show)],'1 月 3 日')
 const poet=stop('15:15','walk','西村，两位诗人的旧址','穿过景福宫站到「李箱之家」，小展馆周日下午通常 13:00–17:00 开放。再沿玉仁街往西走约 10 分钟，在 57 号找尹东柱寄宿旧址的铭牌。这里是民居，留在街边看就好。',[maplink('이상의 집',31155808,'李箱之家'),maplink('서울 종로구 옥인길 57',0,'玉仁街 57 号'),link('首尔市实走记录',src.poem)])
 const seafood=stop('17:00','fish','西村阶梯家，问今天到的海货','往景福宫站 1 号口折返。问有没有龟足 거북손、顺天泥蚶 순천꼬막 或蒸整鱿。四人先点这三盘，约 ₩69,000。再按当天来货加一道热菜。排队超过 30 分钟就换荞麦饺子锅。',[foodlink(4),foodlink(5),copy('오늘 어떤 해산물이 좋아요?','问今日海鲜')],'看当日来货')
-const kt=stop('07:00','train','退房，去首尔站赶 KTX','前晚约好可装四只行李的大车，或分两辆出租车，从西村直达首尔站 KTX 大厅。目标 08:35 左右开，开车前 30 分钟到站。车上吃早餐，看窗外汉江、田野和山。',[link('KORAIL 购票',src.rail),maplink('서울역 KTX')],'提前买票',details('买哪一班','搜 1 月 4 日 서울 → 부산，优先 08:00–09:00 发车、11:20 前抵达的直达 KTX。参考 019 次 08:35–11:04、021 次 08:58–11:16，来自相邻周一的时刻表。按当日售票结果选，总耗时比开车先后更重要。'))
-const nampo=stop('11:15','bag','出站走连廊，先寄存四人的行李','釜山站 2 楼候车厅 9 或 10 号门左侧走连廊，约 250 米到协成 Marina G7。先按房东指引寄存，16:00 后手机入住。回釜山站乘 1 号线一站到中央站，1 号口找「골목 안」箭头。',[maplink('부산 협성마리나G7'),next('stay','住宿详情','small-link'),copy('체크인 전에 짐을 맡길 수 있을까요?','寄存行李')])
+const kt=stop('07:00','train','退房，去首尔站赶 KTX','前晚约好可装四只行李的大车，或分两辆出租车，从西村直达首尔站 KTX 大厅。目标 08:35 左右开，开车前 30 分钟到站。车上吃早餐，看窗外汉江、田野和山。',[link('KORAIL 购票',src.rail),maplink('서울역 KTX')],'提前买票',details('买哪一班','搜 1 月 4 日 서울 → 부산，优先 08:00–09:00 发车、11:20 前抵达的直达 KTX。参考 019 次 08:35–11:04、021 次 08:58–11:16，以上为 2026 年 12 月 21 日周一的时刻参考。1 月 4 日的车次、时间和座位以 KORAIL 实际售票为准。'))
+const nampo=stop('11:15','bag','出站走连廊，先寄存四人的行李','釜山站 2 楼候车厅 9 或 10 号门左侧走连廊，约 250 米到协成 Marina G7。若搭 021 次，寄存顺延至约 11:30。按房东指引放箱，问清最晚取件时间，16:00 后手机入住。回釜山站乘 1 号线一站到中央站，1 号口找「골목 안」箭头。',[maplink('부산 협성마리나G7'),next('stay','住宿详情','small-link'),copy('체크인 전에 짐을 맡길 수 있을까요?','寄存行李')])
 const cod=stop('12:10','food','小巷里的不倒翁食堂','오뚜기식당 的鳕鱼清汤 대구탕 约 ₩22,000。想换口感就问刺身定食 회백반，四人可各选两份。吃完回到中央站，下午不用换线。',[foodlink(6),copy('대구탕 두 개랑 회백반 두 개 주세요.','复制点单句')])
-const fishmarket=stop('18:40','fish','回札嘎其，挑一家烤鱼铺','1 号线到札嘎其站，从市场外围的烤鱼巷看起。找明码标价、有客人现吃的铺子，先问四人份里有几种鱼、是否含饭。给烤杂鱼留 ₩15,000–25,000 / 人。饭后从札嘎其搭 1 号线三站回釜山站，取行李入住。',[maplink('부산 자갈치시장 생선구이 골목'),copy('모둠 생선구이 네 명이면 얼마예요?','问四人总价')],'街区选店')
+const fishmarket=stop('18:40','fish','回札嘎其，挑一家烤鱼铺','1 号线到札嘎其站，从市场外围的烤鱼巷看起。找明码标价、有客人现吃的铺子，先问四人份里有几种鱼、是否含饭。给烤杂鱼留 ₩15,000–25,000 / 人。若赶着取箱或路面结冰，饭后直接从札嘎其站坐 1 号线三站回釜山站。',[maplink('부산 자갈치시장 생선구이 골목'),copy('모둠 생선구이 네 명이면 얼마예요?','问四人总价')],'街区选店')
+const gwangbok=stop('20:00','star','光复路看灯，走到南浦站','确认 21:15 后仍能取行李，再加这段 30–40 分钟的夜走。从 BIFF 广场沿光复路向东，到 시티스폿 看灯，再步行至南浦站，乘 1 号线往老圃方向两站回釜山站，取箱入住。',[maplink('부산 비프광장',0,'BIFF 广场'),maplink('부산 광복로 시티스폿',0,'灯饰主街'),maplink('부산 남포역',0,'南浦站'),link('釜山官方活动','https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000')],'可选',details('亮灯时间','2026 年 12 月 4 日至 2027 年 1 月 31 日，每晚 17:30–22:30。风雪天或取件时间未确认就跳过。'))
 const days=[
-{label:'抵达首尔',ico:'plane',city:'BEIJING → SEOUL',title:'乙支路的老味道，清溪川的灯',alt:'晚到首尔，留住河边的灯',altbtn:'晚到版',area:'首尔 · 西村住 2 晚',dist:'约 4 km',short:'约 2 km',
+{label:'抵达首尔',ico:'plane',city:'BEIJING → SEOUL',title:'乙支路的老味道，清溪川的灯',alt:'晚到首尔，留住河边的灯',altbtn:'晚到版',area:'首尔 · 西村住 2 晚',dist:'约 5 km',short:'约 4 km',
 note:['这晚可以多玩一件事','沿途集三枚冬季印章','先在手机登记，再找各会场的官方二维码。集满至少 3 枚可按规则到指定处领券。点位、发放日和库存以活动页为准，别为凑章绕远。',link('官方集章说明',src.stamp)+link('登记入口','https://winterfestival-stamptour.co.kr/')],
 morning:[stop('05:40','plane','北京首都 → 首尔仁川','优先看国航 CA123，首都 T3 约 08:40–08:45 起飞，韩国时间 11:40 到仁川 T1。预留 3 小时办理国际出发，落地后给入境和取行李留 60–90 分钟。',[link('仁川机场班表',src.arr),link('国航查票',src.air)],'冬季班表',details('想晚起一点','也可查 CA137，首都约 10:00 飞至金浦 GMP，约 13:05 落地。金浦机场乘地铁 5 号线到光化门，再打车进西村。 '+link('金浦机场',src.gmp)))],
-plan:[rail,tea,dinner,lights,tower],
-backup:[stop('17:30','bag','先去西村放行李','按照实际落地时间乘机场铁路进城。晚到就略过茶房和市集。入夜后从景福宫站乘 3 号线到乙支路 3 街，约 20 分钟。',[link('AREX 班次',src.express),next('stay','看住处','small-link')]),{...dinner,time:'18:30'},{...lights,time:'20:00'},stop('21:00','bed','从清溪广场回西村','若仍有精神，可以向北绕到光化门看投影。当天 23:00 收灯，不必等到最后。',[link('灯节时间',src.winter)])]},
+plan:[rail,tea,dinner,tower,lights,backToSeochon],
+backup:[stop('17:30','bag','先去西村放行李','按照实际落地时间乘机场铁路进城。晚到就略过茶房和市集。入夜后从景福宫站乘 3 号线到乙支路 3 街，约 20 分钟。',[link('AREX 班次',src.express),next('stay','看住处','small-link')]),{...dinner,time:'18:30',body:dinner.body+' 19:30 前后离店，沿乙支路往市厅方向走，到乙支路入口站附近往北，约 25 分钟到清溪广场。'},{...lights,time:'20:00'},{...backToSeochon,time:'21:00'}]},
 {label:'首尔漫步',ico:'gate',city:'SEOUL',title:'德寿宫石墙路，西村诗人巷',alt:'躲进老城的展馆和书房',area:'首尔 · 贞洞与西村',dist:'约 7 km',short:'约 3 km',
 note:['错过走秀也值得来','在广场滑一小时冰','首尔广场冰场本季开到 2 月 9 日，周日 10:00–21:30。₩1,000 含冰鞋、头盔和护膝，可现场购票或提前预约。可替换上午的贞洞散步，手套自备。',link('官方冰场信息',src.winter+'#festival-7')],
 morning:[soup,observ],plan:[stop('09:40','walk','石墙、红砖剧场和白塔','沿德寿宫石墙路走到贞洞街，过红砖剧场，从加拿大使馆右侧上坡到贞洞公园找旧俄国公使馆白塔。下坡往新门路，进首尔历史博物馆 3 层看中文常设展，约 11:35 出馆。',[maplink('서울 정동공원'),link('贞洞建筑路线',src.lane),link('博物馆',src.museum)],'约 2.5–3 km'),lunch,hanbok,poet,seafood,stop('19:00','bed','散步回西村，为明早留体力','从餐馆沿紫霞门路往住处慢走。便利店备好饭团和水，把 KTX 票存到手机，早睡。',[maplink('경복궁역')])],
 backup:[stop('09:50','gate','首尔历史博物馆慢看','从展望台打车到新门路 55 号，常设馆周日 09:00–18:00 免费。重点看城市模型和汉阳旧地图，11:35 前离馆。',[link('参观须知',src.museum),maplink('서울역사박물관')]),lunch,hanbok,stop('15:00','coffee','把西村缩成一站','天气恶劣就略过户外走秀，打车去李箱之家，再在附近咖啡馆坐到晚餐。路面结冰时跳过上坡找铭牌这段。',[maplink('이상의 집',31155808)]),seafood]},
-{label:'南下釜山',ico:'train',city:'SEOUL → BUSAN',title:'乘早班列车，去没云台等日落',alt:'港口老街里的旧书和热鱼汤',area:'釜山站 · 住 2 晚',dist:'约 5 km',short:'约 2 km',
+{label:'南下釜山',ico:'train',city:'SEOUL → BUSAN',title:'乘早班列车，去没云台等日落',alt:'港口老街里的旧书和热鱼汤',area:'釜山站 · 住 2 晚',dist:'约 5–6 km',short:'约 2–3 km',
 note:['西海岸的时间表','把最后半小时留给沙滩','没云台冬季 18:00 关闭。16:35 前退出林道，天还亮时站到多大浦沙滩，从水边的湿沙看倒影。火车晚点到 14:30 后再出发，就只去沙滩。',next('trail','打开徒步指南','small-link')+link('冬季开放时间',src.hours)],
-morning:[kt,nampo,cod],plan:[stop('13:15','train','坐到 1 号线西端终点','从中央站直达多大浦海水浴场站 다대포해수욕장역。乘车、出站和走到入口共留 50–60 分钟。4 号口出站，沿海滩公园向左去没云台。',[maplink('다대포해수욕장역 4번출구'),link('区政府交通指引',src.trans)]),stop('14:15','walk','松林里穿行，再走西岸木栈道','从公园入口顺路标到多大镇东轩，沿开放林道原路折回，再走西岸 346 米的落照展望台木栈道。约 3–4 公里，边走边停留 2 小时。',[maplink('부산 몰운대유원지'),next('trail','分段走法','small-link')],'小众海岸'),stop('16:40','set','看洛东江口的冬日落霞','到多大浦海水浴场找开阔的西南视野，约 17:25 日落。若有风就缩到海滨公园内侧，17:40 前回地铁站。',[maplink('다대포해수욕장'),link('沙滩与公园',src.beach)]),fishmarket],
-backup:[stop('14:00','walk','宝水洞的旧书店街','从中央洞打车到宝水洞，选两三家开门的旧书铺翻地图册，雨天只走有檐的街段。周一不押注博物馆开门。',[maplink('보수동 책방골목')]),stop('15:30','coffee','富平罐头市场吃热鱼糕','沿国际市场往富平市场的有顶通道走，吃鱼糕串 어묵，再找咖啡店坐到晚饭。市场摊位各自休息，走通道里营业的部分。',[maplink('부평깡통시장')]),fishmarket]},
+morning:[kt,nampo,cod],plan:[stop('13:15','train','坐到 1 号线西端终点','从中央站直达多大浦海水浴场站 다대포해수욕장역。乘车、出站和走到入口共留 50–60 分钟。4 号口出站，沿海滩公园向左去没云台。',[maplink('다대포해수욕장역 4번출구'),link('区政府交通指引',src.trans)]),stop('14:15','walk','松林里穿行，再走西岸木栈道','从公园入口顺路标到多大镇东轩，沿开放林道原路折回，再走西岸 346 米的落照展望台木栈道。约 3–4 公里，边走边停留 2 小时。',[maplink('부산 몰운대유원지'),next('trail','分段走法','small-link')],'小众海岸'),stop('16:40','set','看洛东江口的冬日落霞','到多大浦海水浴场找开阔的西南视野，约 17:25 日落。若有风就缩到海滨公园内侧，17:40 前回地铁站。',[maplink('다대포해수욕장'),link('沙滩与公园',src.beach)])],
+backup:[stop('14:00','walk','宝水洞的旧书店街','从中央洞打车到宝水洞，选两三家开门的旧书铺翻地图册，雨天只走有檐的街段。周一不押注博物馆开门。',[maplink('보수동 책방골목')]),stop('15:30','coffee','富平罐头市场吃热鱼糕','沿国际市场往富平市场的有顶通道走，吃鱼糕串 어묵，再找咖啡店坐到晚饭。市场摊位各自休息，走通道里营业的部分。',[maplink('부평깡통시장')])],after:[fishmarket,gwangbok]},
 
 {label:'釜山海岸',ico:'waves',city:'BUSAN',title:'旧钢厂听竹，广安里看桥',alt:'在旧钢厂翻书，隔窗看海',area:'釜山 · 水营与广安里',dist:'约 6 km',short:'约 2 km',
 note:['夜景席 · 4F','桥灯倒映在酒杯里','SOL Taphouse 朝海一面能看广安大桥。Polle 上 40 人中 21 人推荐、18 人好评、1 人差评。无窗位时先沿海滩看桥，再进去喝一杯。周二不把周末无人机秀排进来。',link('看本地食评','https://polle.com/place/5zpRDv/솔탭하우스')+copy('광안대교가 보이는 창가 자리 있나요?','询问窗位')],
@@ -323,16 +385,16 @@ after:[stop('09:45','bag','抵达 PUS 国际出发厅','按柜台指示办理值
 const pt=(x,y,name,q,id)=>({x,y,name,q,id})
 const fp=(x,y,name,i)=>pt(x,y,name,eats[i][1],eats[i][9])
 const routes=[
-[pt(40,22,'西村','서울 서촌마을'),fp(82,76,'乙支路',1),pt(55,55,'三一桥','서울 청계천 삼일교'),pt(25,65,'清溪广场','청계광장'),pt(13,19,'光化门','광화문광장')],
+[pt(14,16,'西村','서울 서촌마을'),fp(84,76,'乙支路',1),pt(35,17,'光化门','광화문광장'),pt(28,66,'清溪广场','청계광장'),pt(60,62,'三一桥','서울 청계천 삼일교'),pt(81,20,'钟路3街','종로3가역 3호선')],
 [pt(79,74,'贞洞展望台','정동전망대'),pt(34,76,'贞洞公园','정동공원'),pt(23,52,'历史博物馆','서울역사박물관'),pt(72,37,'光化门','광화문광장'),pt(44,14,'西村','이상의 집',31155808)],
-[pt(85,16,'釜山站','부산역'),fp(67,63,'中央洞',6),pt(35,72,'没云台','몰운대유원지'),pt(16,49,'多大浦','다대포해수욕장'),pt(43,22,'札嘎其','부산 자갈치시장')],
+[pt(85,16,'釜山站','부산역'),fp(70,70,'中央洞',6),pt(35,72,'没云台','몰운대유원지'),pt(16,49,'多大浦','다대포해수욕장'),pt(35,19,'札嘎其','부산 자갈치시장'),pt(59,18,'光复路','부산 광복로 시티스폿')],
 [pt(40,19,'旧钢厂','부산 F1963'),pt(84,49,'民乐公园','민락수변공원'),pt(57,62,'广安里','광안리해수욕장'),fp(17,48,'大鰤鱼',7),fp(29,79,'桥景酒吧',9)],
 [pt(84,75,'釜山站','부산역'),pt(69,38,'西面','부산 서면역'),pt(40,65,'沙上','사상역 부산김해경전철'),pt(16,30,'金海机场','김해국제공항 국제선')]
 ]
 const other=[
-routes[0].slice(0,4),
+[routes[0][0],routes[0][1],...routes[0].slice(3)],
 [routes[1][0],...routes[1].slice(2)],
-[pt(80,24,'釜山站','부산역'),fp(67,62,'中央洞',6),pt(16,31,'宝水洞','보수동 책방골목'),pt(19,66,'富平市场','부평깡통시장'),pt(44,76,'札嘎其','부산 자갈치시장')],
+[pt(80,24,'釜山站','부산역'),fp(67,62,'中央洞',6),pt(16,31,'宝水洞','보수동 책방골목'),pt(19,66,'富平市场','부평깡통시장'),pt(44,76,'札嘎其','부산 자갈치시장'),pt(45,17,'光复路','부산 광복로 시티스폿')],
 [routes[3][0],...routes[3].slice(2)],routes[4]]
 const seas=['M-5 83 C94 127 158 93 370 139','M329 -4 L321 73 Q317 92 369 92','M-5 84 C18 97 10 113 59 122 L120 141 Q124 177 194 107 Q254 121 300 60 L370 57 V219 H-5Z','M70 220 98 162 Q175 119 255 143 L303 114 380 116 V219Z','M113 -5 C98 63 123 81 88 135 S98 200 89 210']
 let focusSpots=[]
@@ -359,7 +421,7 @@ const altDays=[false,false,false,false,false]
 function day(i){
 const d=days[i],alt=altDays[i]
 const stops=d.morning.concat(alt?d.backup:d.plan,d.after||[])
-return dayTabs(i)+'<div class="grid"><article class="daybody"><div class="headline">'+desc('DAY 0'+(i+1)+'　/　'+d.city,alt?d.alt:d.title,meta('pin',d.area)+meta('walk',alt?d.short:d.dist)+(i===4?'':meta('set','日落约 17:25')))+'<div class="switch"><button data-alt="0" aria-pressed="'+!alt+'">'+icon(i===4?'bag':'sun')+(d.normal||'推荐版')+'</button><button data-alt="1" aria-pressed="'+alt+'">'+icon(i===0?'plane':i===4?'train':'weather')+(d.altbtn||'风雪版')+'</button></div></div><ol class="timeline">'+list(stops.map(timeline))+'</ol><div class="next">'+(i>0?next('day'+i,'前一天','pill'):'')+(i<4?next('day'+(i+2),'下一天 · '+days[i+1].label):next('tips','交通与预算'))+'</div></article><aside>'+mapCard(i,alt)+noteBox(d.note)+'</aside></div>'
+return dayTabs(i)+'<div class="grid"><article class="daybody"><div class="headline">'+desc('DAY 0'+(i+1)+'　/　'+d.city,alt?d.alt:d.title,meta('pin',d.area)+meta('walk',alt?d.short:d.dist)+(i===4?'':meta('set','日落约 17:25')))+'<div class="switch"><button data-alt="0" aria-pressed="'+!alt+'">'+icon(i===4?'bag':'sun')+(d.normal||'推荐版')+'</button><button data-alt="1" aria-pressed="'+alt+'">'+icon(i===0?'plane':i===4?'train':'weather')+(d.altbtn||'风雪版')+'</button></div></div><ol class="timeline">'+list(stops.map(timeline))+'</ol><div class="next">'+(i>0?next('day'+i,'前一天','pill'):'')+(i<4?next('day'+(i+2),'下一天 · '+days[i+1].label):next('tips','交通与预算'))+'</div></article><aside>'+mapCard(i,alt)+noteBox(d.note)+(i<4?'<div class="card box picks"><h3>当天还能怎么玩</h3><p>'+['南大门带鱼，还是乙支路海螺？比较晚餐和灯节走法。','比较贞洞、滑冰和两座市场，给下午的韩服秀留足时间。','松林、长线渔港、松岛缆车和雨天书街，午饭后只走一条。','比较海崖、钢厂和胶囊列车，再挑一家鰤鱼店和桥景酒吧。'][i]+'</p>'+showIdeas('看 1 月 '+(i+2)+' 日的备选',Object.keys(ideas).filter(k=>ideas[k].d===i+2).join(' '),'small-link')+'</div>':'')+'</aside></div>'
 }
 
 const RMB=x=>'¥'+x.toLocaleString('zh-CN',{maximumFractionDigits:2})
@@ -374,11 +436,11 @@ const listing=(id,b)=>'https://www.airbnb.com/rooms/'+id+'?adults=4&check_in=202
 const staySearch=b=>'https://www.airbnb.com/s/'+(b?'Busan-Station--Busan--South-Korea':'Jongno~gu--Seoul--South-Korea')+'/homes?adults=4&checkin=2027-01-0'+(b?4:2)+'&checkout=2027-01-0'+(b?6:4)+'&min_bedrooms=3&min_bathrooms=2&room_types%5B%5D=Entire%20home%2Fapt&currency=CNY'
 function roomCard([name,price,id,rating,spec,beds,why,watch],i){
 let on=picked.includes(i)
-return '<article class="card box staybox '+(on?'staypick':'')+'"><div class="over">'+(i<2?'首尔　01.02 – 04':'釜山　01.04 – 06')+(i%2?'　备选':'　首选')+'</div><h3>'+name+'</h3><div class="kor">'+spec+'　★ '+rating+'</div>'+tag('四人两晚 '+RMB(price),'cool')+' '+tag('每晚约 '+RMB(price/2))+'<p><b>'+beds+'</b></p><p>'+why+'</p><div class="info">'+watch+'</div>'+actions(link('Airbnb 房源',listing(id,i>1)),'<button class="go" data-stay="'+i+'" aria-pressed="'+on+'">'+(on?'已计入预算 ✓':'换这套算价')+'</button>')+'</article>'
+return '<article class="card box staybox '+(on?'staypick':'')+'"><div class="over">'+(i<2?'首尔　01.02 – 04':'釜山　01.04 – 06')+(i%2?'　备选':'　首选')+'</div><h3>'+name+'</h3><div class="kor">'+spec+'　★ '+rating+'</div>'+tag('四人两晚 '+RMB(price),'cool')+' '+tag('每晚约 '+RMB(price/2))+'<p><b>'+beds+'</b></p><p>'+why+'</p><div class="info">'+watch+'</div>'+actions(link('Airbnb 房源',listing(id,i>1)),link('查看相册',listing(id,i>1)+'&modal=PHOTO_TOUR_SCROLLABLE'),'<button class="go" data-stay="'+i+'" aria-pressed="'+on+'">'+(on?'已计入预算 ✓':'换这套算价')+'</button>')+'</article>'
 }
 function stays(){
 let cost=rooms[picked[0]][1]+rooms[picked[1]][1]
-return '<section class="page"><div class="headline">'+desc('STAYS　/　2 + 1 + 1','四个人，三间独立卧室','每晚整套预算 ¥2,000–3,000。按四位成人查找，两人同住，另外两人各一间。每套都有至少两间卫生间。')+'</div><div class="stay-total"><div><strong>四晚共 '+RMB(cost)+'</strong><p>每人 '+RMB(cost/4)+'　·　每晚整套平均 '+RMB(cost/4)+'</p></div>'+next('tips','并入行程预算')+'</div><p class="dim" style="margin:0 0 18px">2026 年 12 月 17 日按对应日期查到的人民币整套搜索价，未确认最终税费。房态、清洁费、取消截止和结算总价以平台为准。下方选择只用于试算，不会下单。</p><div class="tiles">'+list(rooms.map(roomCard))+'</div><div class="card box block"><h3>抵达和退房，先把箱子安排好</h3>'+steps([
+return '<section class="page"><div class="headline">'+desc('STAYS　/　2 + 1 + 1','四个人，三间独立卧室','每晚整套预算 ¥2,000–3,000。按四位成人查找，两人同住，另外两人各一间。每套都有至少两间卫生间。')+'</div><div class="stay-total"><div><strong>四晚共 '+RMB(cost)+'</strong><p>每人 '+RMB(cost/4)+'　·　每晚整套平均 '+RMB(cost/4)+'</p></div>'+next('tips','并入行程预算')+'</div><p class="dim" style="margin:0 0 18px">2026 年 12 月 17 日按对应日期查到的人民币整套搜索价，未确认最终税费。房态、清洁费、取消截止和结算总价以平台为准。下方选择只用于试算，不会下单。</p><div class="stay-compare"><p><b>首尔</b>　Miujae 两晚省 ¥728，房东写明冬季设温。若四人更看重早上能同时洗漱，换三卫的 Minujeong。</p><p><b>釜山</b>　两套都比每晚预算低，出站就能走连廊。高层海景两晚只多 ¥179，优先问能否确认朝向。若不能，选同楼港景。</p></div><div class="tiles">'+list(rooms.map(roomCard))+'</div><div class="card box block"><h3>抵达和退房，先把箱子安排好</h3>'+steps([
 ['首尔','把 15:00 当作进门时间','两套都在西村。先问房东能否在 14:30 寄存、门外可否短停。若不能提前放行李，就先在首尔站吃午饭，等到 14:30 再乘车去住处，茶房可以跳过。周一早上 07:00 约车去首尔站。',link('同日三卧整租',staySearch(false))],
 ['釜山','从 KTX 站走连廊','釜山站二楼 9 或 10 号门出来走左侧连廊，到协成 Marina G7。两套均可寄存，先确认 11:15 到时的交接处和晚间取回方式。周三早晨约大车到指定上客点。',link('公寓交通说明','https://www.brownsuitesbusan.com/homepage/KOR/index/index')+maplink('부산 협성마리나G7')+link('同日三卧整租',staySearch(true))],
 ['备选','想要前台服务，可看仁寺洞 Orakai','Orakai Insadong Suites 三卧豪华套房约 98 ㎡，1 张特大床加两间单床房，2 卫。查到四人两晚含税 ¥5,928，不含早餐。可寄存，但第三卧无窗、周日无清扫，优先选西村韩屋。若换这家，早上从钟路 3 街坐 1 号线去首尔站。',link('三卧房型','https://insa.orakaihotels.com/en/room/roomView.asp?page_code=threebedroom')+link('住期报价','https://www.booking.com/hotel/kr/orakai-insadong-suites.html?checkin=2027-01-02&checkout=2027-01-04&group_adults=4&no_rooms=1&group_children=0&selected_currency=CNY')]
@@ -406,20 +468,296 @@ $('#calcNote').textContent=vals.rate?('汇率为估算值。'+(vals.flights?'已
 }
 
 const steps=rows=>'<ol class="steps">'+list(rows.map(([a,b,c,d])=>'<li><h3><b>'+a+'</b>'+b+'</h3><p>'+c+'</p>'+(d?actions(d):'')+'</li>'))+'</ol>'
-function trail(){return '<section class="page"><div class="headline">'+desc('BUSAN　/　JAN 04','没云台的松林，洛东江口的晚霞','釜山西南岸 · 轻徒步约 3–4 公里 · 含拍照 2–2.5 小时 · 有坡道和台阶')+next('day3','回到 1 月 4 日','pill')+'</div><div class="grid long"><div class="card box"><h3>从多大浦终点站开始</h3><p>没云台曾经是座岛。先走有海风声的林子，再退到开阔的河口看天色，方向和光线各不相同。下列距离是这段自选往返的估计。</p>'+steps([
+function trail(){return '<section class="page"><div class="headline">'+desc('BUSAN　/　JAN 04','没云台的松林，洛东江口的晚霞','釜山西南岸 · 轻徒步约 3–4 公里 · 含拍照 2–2.5 小时 · 有坡道和台阶')+actions(showIdeas('比较三条海岸线','cape port hike'),next('day3','回到 1 月 4 日','pill'))+'</div><div class="grid long"><div class="card box"><h3>从多大浦终点站开始</h3><p>没云台曾经是座岛。先走有海风声的林子，再退到开阔的河口看天色，方向和光线各不相同。下列距离是这段自选往返的估计。</p>'+steps([
 ['13:15','中央站 → 多大浦海水浴场站','地铁 1 号线坐到 다대포해수욕장，不要提前一站在 다대포항 下车。4 号口出来，面向海往左走，穿过海滨公园到没云台入口。',maplink('다대포해수욕장역 4번출구')+link('交通与出口',src.trans)],
 ['14:15','入口 → 多大镇东轩 → 折返','看入口的开放路线牌，沿松林主路找 다대진 동헌。停下来听海浪，转到观景空地看看海上小岛，随后原路回入口。给这段 60–75 分钟，15:10 最迟回头。',maplink('몰운대유원지')+maplink('부산 다대진 동헌',0,'东轩')],
 ['15:40','西侧落照展望台','找 낙조전망대 指示。区政府记载的木栈道长 346 米。靠岸走，原路折返，留出拍照和返回时间。若有封闭标志，直接去海滩公园。',maplink('몰운대 낙조전망대')+link('区政府介绍',src.cape)],
 ['16:35','退出林道 → 多大浦沙滩','日落约 17:25，站在干沙边缘找潮水退下留下的镜面。潮位高时在公园边欣赏，不下滩涂。17:40 收工，回到车站搭 1 号线。',maplink('다대포해수욕장')+link('公园介绍',src.beach)]
-])+'</div><div>'+noteBox(['冬季通行','日落前先离开林子','10 月至 3 月开放时间为 06:00–18:00。走防滑鞋，带手套、挡风外层和水。出发前查釜山沙下区风浪、积雪及公告；大风、结冰或管制时改走市内路线。',link('开放时间',src.hours)+link('韩国气象厅',src.weather)])+'<section class="card box"><div class="over">延长线　/　只选一条</div><h3>更想看渔港和芦苇？</h3><p>可以用官方 YOLO 海鸥路第 7 线替换林道。新平洞交叉口 신평동교차로 → 长林浦口 장림포구 → 晚霞亭休息站 노을정휴게소 → 多大浦海水浴场。</p><p>全程 7 公里，官方步行参考 1 小时 40 分钟。给拍照和找路留到 2.5–3 小时，最迟 13:45 从起点走。火车晚点就用上面的短线。</p>'+actions(maplink('부산 신평동교차로',0,'起点'),maplink('장림포구',0,'长林浦口'),link('沙下区步道',src.trail))+'</section></div></div></section>'}
+])+'</div><div>'+noteBox(['冬季通行','日落前先离开林子','10 月至 3 月开放时间为 06:00–18:00。走防滑鞋，带手套、挡风外层和水。出发前查釜山沙下区风浪、积雪及公告；大风、结冰或管制时改走市内路线。',link('开放时间',src.hours)+link('韩国气象厅',src.weather)])+'<section class="card box"><div class="over">另选一线　/　1 月 4 日</div><h3>更想看渔港和芦苇？</h3><p>可以用官方 YOLO 海鸥路第 7 线替换林道。新平洞交叉口 신평동교차로 → 长林浦口 장림포구 → 晚霞亭休息站 노을정휴게소 → 多大浦海水浴场。</p><p>全程 7 公里，官方步行参考 1 小时 40 分钟。给拍照和找路留到 2.5–3 小时，最迟 13:45 从起点走。火车晚点就用上面的短线。</p>'+actions(maplink('부산 신평동교차로',0,'起点'),maplink('장림포구',0,'长林浦口'),link('沙下区步道',src.trail))+'</section></div></div><section class="card box block"><div class="over">BUSAN　/　JAN 05</div><h3>想看陡峭海崖，就把第二天上午留给二妓台</h3><p>用五六岛码头至东生末的 YOLO 第 5 线替换 F1963。官方全长 4.5 公里，净走 1 小时 30 分钟。算上台阶和拍照，给四个人留 3 小时。出门前查风浪，现场有封闭、台阶结冰或浪高时改去钢厂书店。</p>'+steps([
+['08:10','从釜山站去五六岛','四人打车到 오륙도 스카이워크，或从庆星大·釜庆大站 5 号口转 24、27 或 131 路。玻璃观景台单独管理，若关闭，先确认海岸步道能否通行。',maplink('오륙도 스카이워크',0,'下车点')+link('市府交通说明','https://blog.naver.com/cooolbusan/224215281807')],
+['09:30','从码头向北，海在右手','起步前可在海波浪路游客中心公厕附近找起点纪念章。沿迎日公园 오륙도해맞이공원、叠石 농바위 和裙岩 치마바위 方向走。认准二妓台和 동생말 的路牌，避免沿着海波浪路一直走到海云台。',maplink('오륙도 선착장',0,'五六岛码头')+maplink('이기대 농바위',0,'叠石')+link('釜山市路线图','https://www.busan.go.kr/galmaetgil/trip0205')],
+['途中','广场、海女旧棚、海蚀洞、吊桥','经过 어울마당 后找海女旧棚和海蚀洞的路牌。留在开放步道上看浪，不下礁石。若只想走 60–90 分钟，直接从东生末出发，往 어울마당 方向走 30–40 分钟就原路返回。',maplink('이기대 어울마당',0,'沿途广场')+diary('6acb4bd00000000012035694','10/11','实走记录')],
+['12:30','东生末展望台看桥，下山约车','在 동생말전망대 看广安大桥，走到龙湖星光公园边的可停车处约车，去广安里高麻吃热鳕鱼汤。下午沿海散步或找间咖啡馆休息，17:30 接大鰤鱼晚餐。',maplink('동생말전망대',0,'展望台')+maplink('용호별빛공원',0,'叫车点')+foodlink(8)]
+])+'</section></section>'}
 function tips(){return '<section class="page"><div class="headline">'+desc('TRAVEL NOTES','先订交通，再选两处落脚点','班表用于找票，余票、价格和航站楼以实际预订页为准。全程没有代订。')+'<button class="pill" data-check>打开清单 '+icon('bag')+'</button></div><div class="grid long"><div><div class="card box"><h3>三段交通</h3>'+steps([
 ['01.02','北京首都 PEK → 首尔','优先 CA123，约 08:40–08:45 从首都 T3 起飞，11:40 抵达仁川 T1。备选 CA137 约 10:00 → 13:05 到金浦，搭 5 号线到光化门再转车到西村。北京出发、回程抵京显示北京时间，韩国境内均看当地时间。',link('国航查票',src.air)+link('仁川机场',src.arr)+link('金浦机场',src.gmp)+link('AREX',src.express)],
-['01.04','首尔站 → 釜山站','1 月 4 日周一，KORAIL 选择 Seoul → Busan，直达 KTX 普通席每人约 ₩60,000。以 08:35 → 11:04 为参考，目标 11:20 前到。选 서울역 出发，避开水西站出发的 SRT。',link('KORAIL 官方订票',src.rail)+maplink('서울역 KTX',0,'首尔站')+link('参考班次','https://train.asamaru.net/시간표/서울역-경부선-고속철도/출발/부산역-경부선-고속철도/도착/')],
+['01.04','首尔站 → 釜山站','1 月 4 日周一，KORAIL 选择 Seoul → Busan，直达 KTX 普通席每人约 ₩60,000。目标 11:20 前到。参考 2026 年 12 月 21 日周一的 019 次 08:35–11:04 或 021 次 08:58–11:16，订票时核对 1 月 4 日班表。选 서울역 出发，避开水西站出发的 SRT。',link('KORAIL 官方订票',src.rail)+maplink('서울역 KTX',0,'首尔站')+link('参考班次','https://train.asamaru.net/시간표/서울역-경부선-고속철도/출발/부산역-경부선-고속철도/도착/')],
 ['01.06','釜山金海 PUS → 北京首都 PEK','金海机场冬季班表中，周三有 CA130，12:45 起飞，约 14:20–14:25 到北京。建议 09:45 前到金海国际航站楼。釜山站旁公寓 08:10 约大车，地铁换轻轨则 07:40 动身。',link('金海国际航班',src.pus)+link('机场交通',src.tra)+next('day5','算好回程时间','small-link')]
 ])+'</div><div class="card box"><h3>四个人出行，交通这样选</h3>'+steps([
-['行李','两段接送先约好','四人各带大箱时，机场到西村、周一西村去首尔站和周三去金海机场，都应提前确认大车后备厢能否装下，或分乘两辆出租车。只带小包时四个人同乘一辆普通出租车更方便。',next('stay','看三卧住宿与连廊走法','small-link')],
-['车票','同车厢优先','KTX 选同一排过道两边的 2＋2 座位。先在车厢入口行李架放好大箱，随身包留在身边。到釜山后先寄存，晚饭后再回来入住。',link('KORAIL',src.rail)]
+['行李','三段接送先约好','四人各带大箱时，机场到西村、周一西村去首尔站和周三去金海机场，都应提前确认大车后备厢能否装下，或分乘两辆出租车。只带小包时四个人同乘一辆普通出租车更方便。',next('stay','看三卧住宿与连廊走法','small-link')],
+['车票','同车厢优先','KTX 选同一排过道两边的 2＋2 座位。先在车厢入口行李架放好大箱，随身包留在身边。到釜山后先寄存，若晚饭后想逛光复路灯饰，先确认 21:15 后能取箱。',link('KORAIL',src.rail)]
 ])+'</div></div><aside>'+calculator()+'<section class="card box"><h3>出发前先核入境资格</h3><p>若持中国普通护照自由行，先按国籍和旅行目的核实韩国签证或适用的豁免条件。团队政策不能直接套用。</p><p>若需电子入境申报，可在 12 月 31 日或 1 月 1 日通过免费官网填报，备好首晚韩文地址和返程航班。</p>'+actions(link('签证查询',src.visa),link('电子入境卡',src.entry))+'</section><section class="card box"><h3>在当地好用的几件事</h3><p>一人一张 T-money，便利店购卡，留韩元现金充值。机场铁路直达车与 KTX 单独买票。市内公交上下车都刷卡。</p><p>Naver Map 用韩文搜店。先下载 Papago 韩语包，把酒店地址和票据截图。室内外温差大，穿能分层脱下的衣服。</p><p>旅游咨询 1330，急救与消防 119，报警 112。海边的风会比地铁出口冷很多。</p>'+actions(link('天气预报',src.weather),next('food','点餐韩语','small-link'))+'</section></aside></div></section>'}
+
+const diary=(id,date,title)=>link('小红书 '+date+' · '+title,'https://www.xiaohongshu.com/explore/'+id)
+const guideLinks={
+  busan:'https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000',
+  f:'https://www.f1963.org/ko/',cruise:'https://www.busanaircruise.co.kr/info/',
+  stairs:'https://polle.com/place/11JeDN/서촌%20계단집',sol:'https://polle.com/place/5zpRDv/솔탭하우스',
+  mang:'https://english.visitseoul.net/restaurants/WooyirakMangwon/ENPqv9fch',
+  tong:'https://english.visitseoul.net/shopping/Tongin-Market/ENP000281'
+}
+const pickIdea=(d,cat,name,ko,time,length,cost,plus,minus,how,voice,refs)=>({d,cat,name,ko,time,length,cost,plus,minus,how,voice,refs})
+const ideas={
+gate:pickIdea(2,'冬季活动','光化门投影与冬夜市集','광화문광장','18:15 起','45–60 分','广场免费，另计小吃',
+'门楼本身就是银幕。先看北侧投影，再沿中轴向南逛手作摊，接清溪川不用折返。',
+'周六市集可能排长队。四个人在入口约好集合点，只想看光影就略过摊位。',
+'两项都到 1 月 10 日。投影 18:00–23:00，周六市集 17:30–22:30。若晚饭后已过 19:30，直接去清溪广场。扫码集章先登记，奖品看库存。',
+'12 月开幕实访喜欢城门投影和手作摊，也拍到市集长队。1 月的等候时间仍要到场看。',
+[link('冬季庆典',src.winter),link('集章规则',src.stamp),diary('6b1d5dc9000000000a03e602','12月','光化门集市')]),
+lantern:pickIdea(2,'冬季活动','清溪川彩灯节','청계광장','19:15 起','45–75 分','免费',
+'沿水走约 1.2 公里，能看到宫殿、旧街和霓虹三种首尔。桥下投影和水面倒影最值得停。',
+'官方估时 30–40 分钟，拍照和排队要另留时间。四人下河道后未必能沿途自由进出。',
+'亮灯至 1 月 31 日，每晚 18:00–23:00。清溪广场起步，往三一桥走。官方没有固定顺序，服从当天指引。等候超过 20 分钟就从岸上看，结束后去钟路三街站。',
+'12 月 12 日两篇笔记分别提到开幕夜中途楼梯只出不进、周六限流。一位拍照走到三一桥约一小时。',
+[link('官方问答','https://www.stolantern.com/posts/5?menuId=22'),link('灯区导览',src.lantern),diary('6b1ce105000000001300a490','12/12','首尔灯笼节2026'),diary('6b1e3250000000001100d0f9','12/12','岸上看灯')]),
+eel:pickIdea(2,'海鲜小吃','乙支路印刷巷与丰南海螺','풍남골뱅이','16:00–18:00','约 2 小时','约 ₩96,000 起，面另计',
+'老印厂门面、二楼茶房和辣拌海螺都在地铁站附近。先喝双和茶，再用细面拌盘底的葱丝辣汁。',
+'双和茶带药材味，海螺偏辣，丰南周日休。落地晚先删茶房，吃不了辣去光化门吃烤鱼。',
+'乙支路 3 街站 10 号口找茶房，11 号口找丰南。四杯茶 ₩24,000、两盘海螺加蛋卷 ₩72,000。17 点开饭，留足去光化门的时间。',
+'首尔旅游局收录了这两家老店。推荐依据是菜品特色和周六动线，未找到足够近期评价来估排队时间。',
+[link('老茶房','https://korean.visitseoul.net/area/EuljI-Tea-House-kr/KOP025376'),link('丰南介绍','https://korean.visitseoul.net/restaurants/백년가게-풍남골뱅이/KOP042306')]),
+galchi:pickIdea(2,'海鲜小吃','南大门喜乐带鱼','서울 중구 남대문시장길 22-6 희락갈치','16:30 前后','60–90 分','笔记价约 ₩56,000',
+'红汤炖带鱼配入味的萝卜，适合想吃熟鱼和米饭的人。能连着逛鱼巷、看小锅在街口冒热气。',
+'鱼刺多、桌距近，四人同桌可能等。笔记标周日休，不能当作次日保底。',
+'先核实周六下午是否营业。替换乙支路茶房与丰南，饭后从会贤一带打车去光化门。别再绕回乙支路。',
+'9 月 29 日实访称队伍长但翻台快、座位挤。每人约 ₩14,000 是该次记录，出发前再看菜单。',
+[diary('6ab9fbac00000000140104e5','09/29','南大门喜乐带鱼')]),
+view:pickIdea(3,'街区漫步','贞洞高窗与德寿宫石墙','정동전망대','09:10–11:35','约 2.5 小时','常设展与展望台免费',
+'从市厅 13 楼俯看瓦顶与写字楼，再下楼沿宫墙走到红砖剧场、白塔和城市模型。约 2.5–3 公里。',
+'窗边四连座难等，去白塔还有一段上坡。地面结冰就直接打车去历史博物馆。',
+'周末通常 09:00–17:30，公休日另看公告。西小门厅舍 1 栋乘 3 号电梯。展望台只留 20 分钟，11:35 离开博物馆去避马巷吃烤鱼。',
+'10 月实访喜欢安静的古今同框。9 月另一位工作日也碰到满座，觉得咖啡普通。建议轮流靠窗拍照。',
+[link('市厅开放时间',src.view),link('石墙建筑线',src.lane),link('博物馆',src.museum),diary('6ac5932e0000000014032a4f','10/07','贞洞13楼'),diary('6aa617c3000000002700a78d','09/13','窗边体验')]),
+ice:pickIdea(3,'冬季活动','首尔广场滑冰','서울광장 스케이트장','10:00 场优先','75–90 分','每场合计 ₩4,000',
+'每人 ₩1,000 含冰鞋、头盔和护膝。四人有一两位新手也能一起玩，市厅附近接烤鱼午餐方便。',
+'户外冰场受天气和场次限制。自带手套，空出换鞋时间。想走完整石墙路就别同时订冰场。',
+'本季 12 月 18 日至 2 月 9 日，周日 10:00–21:30。可预订或现场购票。贞洞看完屋顶就回来滑冰，11:30 离开。',
+'查阅时本季尚未开放。票价与时段采用本届公告，现场排队情况留待开场后确认。',
+[link('首尔官方冰场安排',src.winter+'#festival-7')]),
+mang:pickIdea(3,'海鲜小吃','望远市场，从面摊吃到鱼糕','망원시장','10:00–12:00','约 2 小时','预留 ₩50,000–80,000',
+'先吃紫苏刀切面，再分一份炸青椒、热鱼糕和核桃果。四人拆着吃比排四份网红面包更有意思。',
+'从西村向西绕行，牺牲贞洞和烤鱼午餐。炸青椒油重，早到有的店还没开。',
+'6 号线望远站 2 号出口。우이락 11:00 开，官网列原味炸青椒 ₩12,000。12:15 前离开，留一小时回光化门，13:35 到草坪。',
+'12 月有人夸炸青椒馅足、外脆，也嫌油。3 月另一篇更喜欢鱼糕，认为面包排队久且贵。',
+[link('首尔旅游局菜单',guideLinks.mang),diary('6b1b98040000000013007acf','12/11','望远洞小吃'),diary('69a2df29000000001a02860f','03/12','市场锐评')]),
+tong:pickIdea(3,'海鲜小吃','通仁市场铜钱便当','통인시장 도시락카페','11:15–12:35','60–80 分','预留 ₩50,000–70,000',
+'四人各挑一两样对比，油炒年糕、煎物和饭菜放进便当。住西村可睡晚一点，午后走去光化门。',
+'只有合作摊位收代币，份量与开摊数会变。想吃一顿稳妥的整鱼，留在避马巷更省心。',
+'替换烤鱼午餐。官方列周末 11:00–16:00、每月第三个周日休，1 月 3 日为首个周日。先确认售币，再逛摊。临时停卖就直接买小吃。',
+'12 月实访喜欢拼便当，提醒下午可能提前停售。首尔旅游局转载的 6 月访客评论嫌选择少，建议午间去。',
+[link('市场时间与访客评论',guideLinks.tong),diary('6b10ae9d000000002501c9f6','12/03','铜钱拼便当')]),
+runway:pickIdea(3,'冬季活动','光化门草坪韩服秀','광화문광장 잔디마당','13:35 到，14:00 开始','预留 60–90 分','参与规则见主办方',
+'这趟只遇得到这一次。想看当代韩服穿搭，午饭后就站到广场，结束步行进西村。',
+'户外等候冷。上台需看报名资格，观众区域也要现场确认。若受限，提早进西村。',
+'只在 1 月 3 日 14:00。另有传统游戏挑战，周日 10:30–12:00，想踢毽子、跳绳要先看报名，可替代石墙路。1 月 2 日 14:00 迎福表演与进城冲突。',
+'本届走秀仍未举行。官方标注预计 12 月开放报名，暂不把亲自上台列入日程。',
+[link('走秀与报名公告',src.show),link('传统游戏',src.show.split('#')[0]+'#specialTitle4')]),
+poets:pickIdea(3,'街区漫步','西村的两位诗人','이상의 집','15:15–16:50','约 90 分','巷道免费，饮品另计',
+'从小展馆到一块不显眼的寄宿铭牌，边走边翻书店，沿途保留住家和小铺混在一起的街景。',
+'旧址是民宅，站街边看就好。冬天下午天黑早，路面滑时放弃玉仁街坡道。',
+'先进李箱之家，周日下午通常 13:00–17:00。沿玉仁街到 57 号找尹东柱铭牌，16:40 往景福宫站折返。展馆临休就改逛沿线小店。',
+'12 月逛店笔记更喜欢西村悠闲的街巷。4 月实访提到李箱之家和洪建翊家屋，春天照片只用于选点。',
+[link('首尔市实走',src.poem),maplink('서울 종로구 옥인길 57',0,'寄宿旧址'),diary('6b154936000000001300bcfc','12/06','西村与北村'),diary('69d8dcf100000000220272fc','04/10','景福宫西侧')]),
+stairs:pickIdea(3,'海鲜小吃','西村阶梯家，按当天来货点','서촌계단집','17:00 起','75–100 分','三盘约 ₩69,000 起',
+'想尝不常吃的品种，这餐最值得留。先问龟足、顺天泥蚶、整鱿，再决定加哪道热菜。',
+'不能预订，份量和供应都有波动。四人只点三盘可能吃不饱，排队超过半小时就换荞麦饺子锅。',
+'景福宫站 1 号口附近。龟足约 ₩15,000、泥蚶 ₩25,000、整鱿 ₩29,000。生蚝不适合所有人，熟食请明确提出全熟。',
+'韩国 Polle 显示 3.9 分，114 推荐、116 好评、8 一般、16 不喜欢。有人偏爱牡蛎，也有人觉得海螺普通。',
+[link('Polle 食评与菜单',guideLinks.stairs),maplink('잘빠진메밀 서촌 본점',35135719,'饺子锅备选')]),
+cape:pickIdea(4,'海岸徒步','没云台松林与多大浦日落','부산 몰운대유원지','14:15–17:40','约 3.5 小时','免费，往返交通另计',
+'最适合换城市这天。往返约 3–4 公里，先走松林、西岸 346 米木栈道，再去河口沙滩。1 号线来回都不用换。',
+'海风强，倒影取决于潮位。火车晚点或 14:30 才能离开市区，就只去多大浦沙滩。',
+'多大浦海水浴场站 4 号口出，先到多大镇东轩再折返。冬季 06:00–18:00，16:35 退出林道。约 17:25 日落，站在干沙边拍，不进潮沟。17:40 回地铁。',
+'11 月实访喜欢这里比广安里安静。2 月冬季照片里的镜面来自退潮湿沙，涨潮时拍栈桥剪影更稳妥。',
+[link('沙下区开放时间',src.hours),link('木栈道',src.cape),link('沙滩',src.beach),diary('6b0d6809000000002602459c','11/30','多大浦看日落'),diary('6980c74b000000000a03150d','02/02','天空之镜')]),
+port:pickIdea(4,'海岸徒步','长林浦口，沿江走到海边','부산 신평동교차로','最迟 13:45 起步','2.5–3 小时','步道免费',
+'喜欢安静的渔港和成片芦苇，选这条。沿沙下区 YOLO 第 7 线走 7 公里，最后也能在多大浦看日落。',
+'比没云台多走约 3–4 公里，路口多、避风处少。两条都走会错过落日。',
+'中央站午饭后直接打车到新平洞交叉口，依次找 장림포구、노을정휴게소 和多大浦海水浴场。官方净走 1 小时 40 分钟，迟到或顶风就改短线。',
+'全程依据沙下区官方路线。近期实访只覆盖终点日落，沿江段的客流与路况缺少同季样本。',
+[link('沙下区路线图',src.trail),maplink('장림포구',0,'长林浦口'),diary('6b0d6809000000002602459c','11/30','终点晚霞')]),
+cable:pickIdea(4,'轻松看海','松岛海上缆车','송도베이스테이션','14:00–16:30','约 2.5 小时','往返普通 ₩76,000，水晶 ₩96,000',
+'十几分钟内从港口上空越过海面。四人多花 ₩20,000 可换透明底，怕高选普通车厢。比去多大浦更靠近南浦。',
+'海风大时会停运。同行未必能独享车厢。放弃多大浦日落，换取早点回城和少爬坡。',
+'从中央洞打车到松岛海边下站，往返岩南公园，只走开放平台。1 月常规 09:00–20:00，提前半小时停售，出发先看公告。返程沿海滩短走，再去札嘎其。',
+'1 月冬季体验更推荐白天坐水晶车，天黑后脚下看不清。淡季偶遇包厢只能当惊喜。',
+[link('缆车票价',guideLinks.cruise+'price?rank=1'),link('当月营业',guideLinks.cruise+'time?rank=2'),diary('69619cf80000000022031a0a','01/10','松岛海上缆车')]),
+books:pickIdea(4,'街区漫步','宝水洞旧书与富平热鱼糕','보수동 책방골목','14:00–17:30','2–3.5 小时','预留 ₩30,000–50,000',
+'到釜山后下雨或四人想分开逛时好用。翻旧地图册、挑明信片，再穿过国际市场去富平吃热鱼糕。',
+'周一书铺各自休息，街与街之间仍需撑伞。少了海景，换来更短的移动车程。',
+'中央洞打车到书店街，约好 15:30 在富平市场入口汇合。挑有顶的通道，咖啡店暖身后去札嘎其。大风天回公寓早入住也近。',
+'这是按街区位置安排的风雨备选。未核到同季周一整条街的开店率，出发先看地图上的当日营业标志。',
+[maplink('부평깡통시장',0,'富平市场'),maplink('부산 자갈치시장 생선구이',0,'烤鱼街')]),
+lights:pickIdea(4,'冬季活动','南浦洞光复路灯树节','부산 광복로 시티스폿','20:00 起','30–40 分','免费',
+'烤鱼晚餐后顺路穿过灯拱门，从 BIFF 广场走到主树。比特意跨区看灯省时，南浦站坐两站就能回去。',
+'商业街人多，拍空街难。如果房东没确认 21:15 后还能取箱，饭后直接回去。',
+'本届 2026 年 12 月 4 日至 2027 年 1 月 31 日，17:30–22:30。BIFF 广场 → 光复路 City Spot → 南浦站，乘 1 号线往老圃。',
+'12 月的两篇现场记录分别提到周边吃饭购物方便，以及主树和灯拱门的位置。建议把它当饭后散步。',
+[link('釜山官方活动',guideLinks.busan),diary('6b13a8a2000000000f02adf1','12/05','南浦冬季灯饰'),diary('6b2144a6000000000f0392c3','12月','主树与拱门')]),
+hike:pickIdea(5,'海岸徒步','五六岛到二妓台，迎着浪走','오륙도 선착장','09:30–12:30','2.5–3 小时','步道免费，接驳另计',
+'悬崖、叠石、海女旧棚、海蚀洞和吊桥，一路向北，海在右手。走到东生末时广安大桥会出现在眼前。',
+'4.5 公里起伏台阶多。风浪、结冰或围挡时放弃整段，换 F1963。玻璃观景台可能单独关闭。',
+'08:10 出门，四人可直接打车去五六岛。公交从庆星大·釜庆大站 5 号口转 24、27 或 131 至天空步道。游客中心附近找海波浪路起点章，按 YOLO 5 线路标走到 동생말，再去龙湖星光公园约车。短版从东生末往 어울마당 折返，留 60–90 分钟。',
+'官方标 4.5 公里、1 小时 30 分。10 月实走含拍照约 4.7 公里、2.5–3 小时。1 月早出发，当天开放范围看入口公告。',
+[link('釜山市第 5 线','https://www.busan.go.kr/galmaetgil/trip0205'),link('市府交通图文','https://blog.naver.com/cooolbusan/224215281807'),maplink('동생말전망대',0,'终点'),link('风浪预报',src.weather),diary('6acb4bd00000000012035694','10/11','五六岛徒步')]),
+factory:pickIdea(5,'街区漫步','F1963 钢索厂、竹林和旧书','부산 F1963','10:00–13:10','约 3 小时含午餐','散步免费，咖啡预留 ₩30,000–40,000',
+'循竹林声音路走到钢索装置，找老印刷机，再在书店共用大桌坐一会。怕冷的人能在室内慢慢逛。',
+'从釜山站转乘费时。网帖里的《爱之迷宫》展到 12 月 31 日，1 月无法按那篇笔记看展。',
+'Terarosa 09:00、YES24 10:00 开门。周二 11:30 起可到 어보 제철소 问时令酱海鲜，周一休。午饭后打车去民乐，风大就多留两小时看展厅。',
+'12 月书店实访最喜欢印刷机与大桌，也提到公交花约一小时。10 月实访喜欢钢缆和竹林，展讯已按园区更新。',
+[link('园区与展期',guideLinks.f),link('到达方式',guideLinks.f+'?c=contact&s=3'),diary('6b1a5f1e0000000004019ff3','12/10','老工厂里的书店'),diary('6ad35a37000000001c00e006','10/20','钢缆与竹林')]),
+capsule:pickIdea(5,'轻松看海','青沙浦到尾浦天空胶囊','청사포정거장','建议订 11:00–13:00','车程约 30 分，整段留 2 小时','四人一车单程约 ₩60,000',
+'四人坐一辆慢车，沿岸约 2 公里。青沙浦先看灯塔，尾浦下车接海云台午餐，拍照省脚力。',
+'从釜山站绕到东边，等候不确定。约到傍晚很可能天黑才上车，换掉 F1963 和民乐全程漫步。',
+'冬季时段参考 08:30–18:00，提前 20 分钟到站。选青沙浦出发、尾浦到达的单程四人票。价格按今年调价后的现场信息估算，付款前核票面。15:00 前往广安里，没票就换钢厂线。',
+'12 月 17 日发布的笔记记录 11 月 28 日临时买到午间票，另有 11 月游客碰到排队拖到天黑。如果四人想坐同一车，先订好白天的时段。',
+[link('官方订票','https://www.bluelinepark.com/booking.do'),link('票价','https://www.bluelinepark.com/skyCapsuleFare.do'),link('运行时间','https://www.bluelinepark.com/skyCapsuleTime.do'),link('调价后实访','https://blog.naver.com/yeahi_/224514503530'),diary('6b22bfdd0000000028010e90','12/17','临时余票'),diary('6b0a4f400000000019036b8a','11/28','冬天排队')]),
+millac:pickIdea(5,'轻松看海','民乐水边公园到广安里','민락수변공원','13:35–17:05','步行 80 分，余时休息','免费，咖啡另计',
+'从游艇和桥侧面走向正面，约 2.5–3 公里。桥塔逐渐重叠又分开，同一座桥能拍到几种构图。',
+'海边横风大，港区有些段落要绕内街。想等日落的人要把晚餐订晚一点，17:30 订位需提前走。',
+'公园 → 民乐生鱼中心 → 海滩北端 → 广安里中段。怕冷就进 Millac the Market 休息。16:50 拍一轮天色，17:05 往广安站走。',
+'8 月的 Millac 实访说坐对方向能看桥，平日夜里偏冷清，买酒可能查护照。仅参考选座，冬天热闹程度未知。',
+[maplink('밀락더마켓',0,'室内市集'),maplink('광안리해수욕장',0,'广安里'),diary('6a8562d50000000012013781','08/19','Millac 看桥')]),
+yellow:pickIdea(5,'海鲜小吃','具明爱，熟成大鰤鱼套餐','구명애포항물회 광안리본점','17:30 订位','90 分','套餐约 ₩155,600',
+'希望四个人坐在一起、事先知道菜价，优先选这里。先吃原味，再用白泡菜和海苔包住油脂较多的腹肉。',
+'座位在广安站附近，想看海要再走一段。季节鱼看当天来货，套餐两人起订，饮料另计。',
+'四人先确认每人 ₩38,900 的套餐是否在售、有无附汤。没货就问民乐厚切，同行不吃生食则选高麻鳕鱼汤。19:00 离店，步行 15–25 分钟去 SOL。',
+'主要依据 Catchtable 的菜单与预约条件。没有足够同季独立点评可做排名，胜在计划容易落实。',
+[link('菜单与预约','https://app.catchtable.co.kr/ct/shop/gmamulhoe'),maplink('고마대구탕',12936607,'熟食备选')]),
+thick:pickIdea(5,'海鲜小吃','民乐巷子里的厚切鰤鱼','오만거때만거 부산 수영구 민락본동로19번길 36-7','17:30 前先问位','约 90 分','实访两人 ₩60,000，四人询价',
+'更喜欢厚切和分次上桌，走完民乐就近吃。适合愿意等现做、用蛤蜊汤收尾的一桌人。',
+'目前只有一篇详细的近期实访。开店时间、四人套餐和当日鱼种都要先问。饭后去 SOL 比从广安站过去远。',
+'改在民乐停留到饭点，先确认周二营业。给店家看「오늘 대방어 있어요? 네 명이면 얼마예요?」。如约了别家先处理原订位，别两头占桌。',
+'11 月 24 日实访提到厚切、分次上桌和鲍鱼蛤蜊汤，双人当晚花费不能直接推成四人套餐价。',
+[diary('6b04d8aa000000002a00f92e','11/24','釜山深夜食堂'),copy('오늘 대방어 있어요? 네 명이면 얼마예요?','问鰤鱼与四人价')]),
+thin:pickIdea(5,'海鲜小吃','广安里真味，薄切配辣鱼汤','부산 광안리 진미횟집','17:30 前确认','约 90 分','时价，先问四人总价',
+'如果更想看海吃鱼，考虑这家。薄切配苏子叶，末尾再吃辣鱼汤，适合不爱厚切口感的人。',
+'同名店多，先用笔记照片核对海边分店和窗位。问清汤费、配菜、是否有四人低消。',
+'拿不到窗位就把看海留给饭后。若周二临休，转高麻吃完岛鲍鱼鳕鱼汤，四碗约 ₩88,000。',
+'11 月 10 日一篇实访提到海景、薄切鰤鱼和辣鱼汤。缺当天菜单和更多独立评价，列为候补。',
+[diary('6af3217a000000000f03b14a','11/10','广安里薄切鰤鱼')]),
+sol:pickIdea(5,'桥景酒吧','SOL Taphouse 四楼桥景','솔탭하우스 광안본점','19:30–21:00','60–90 分','四片披萨 ₩28,000，酒另计',
+'夜景优先选这家。海边四楼、可点单片披萨，吃过鰤鱼也只需补一点热食。走到金莲山站可回住处。',
+'热门窗位很难保证四人同排，精酿价格偏高。没有海侧座就先在沙滩看桥，再入店喝一轮。',
+'广安海边路 153 号 4 楼。查预约页面并问「광안대교가 보이는 창가 자리 있나요?」。周二不为周末无人机秀延后晚餐，21:00 离开。',
+'韩国 Polle 3.9 分，40 份反馈中有 21 推荐、18 好评、1 不喜欢。窗景和按片点披萨常被提及，酒价是顾虑。',
+[link('Polle 本地食评',guideLinks.sol),link('预约页面','https://app.catchtable.co.kr/ct/shop/soltaphouse'),copy('광안대교가 보이는 창가 자리 있나요?','问临桥窗位')]),
+night:pickIdea(5,'桥景酒吧','广安夜行，韩式酒馆','광안야행 부산 수영구 남천동로108번길 54','19:30 前先问位','约 90 分','笔记酒款 ₩6,000 起，另点菜',
+'想四个人坐下聊天、尝传统酒，可换马格利配韩式下酒菜。南川洞一侧有不同角度的桥景。',
+'下酒菜偏辣。酒价是个人记录的起价，四人另点几道菜会比单喝精酿更饱，要先问最低点单。',
+'先查周二营业和四人窗位。晚餐吃得很饱，优先选 SOL 或海边散步。回程走到金莲山站一带，别喝到末班车。',
+'11 月 3 日单篇实访形容窗边安静、能看到广安大桥，也提到辣味。无法从一篇评价推断每天都安静。',
+[diary('6ae932b9000000000b02192c','11/03','海景韩式酒馆')]),
+wine:pickIdea(5,'桥景酒吧','广安里南妹，红酒与牛排','광안리남매 부산 수영구 남천동로108번길 54 2층','傍晚先核营业','约 1.5–2 小时','整餐价看当日菜单',
+'同行有人不吃鱼生又想配酒，考虑把晚餐与看海合并。和广安夜行门牌相同，认准二楼。',
+'现有照片拍于白天，夜间桥景和四人桌待确认。若已经吃完刺身，再来一顿牛排会太多。',
+'提前问营业、四人窗位和酒单。考虑 16:30 左右先看海，开餐时段再坐下，结束直接回住处。想专看夜景仍选 SOL。',
+'9 月 21 日实访偏爱白天海景和约会氛围。只有日间样本，未据此给出夜景推荐分。',
+[diary('6a3157cc0000000016025ca4','09/21','红酒与海景')])
+}
+const plans=[
+{title:'海鲜与老街',note:'首选 · 走走停停',ico:'fish',best:'老茶房、龟足、冬季大鰤鱼，加一条松林海岸线。',trade:'每天都有一餐值得专门去，釜山不绕海云台。若大家都想爬悬崖，就把 5 日上午换成二妓台。',cost:'主线景点免票',rows:[
+['16:00 乙支路茶房 → 17:00 海螺 → 18:15 光化门 → 19:15 清溪川','eel gate lantern'],
+['09:10 贞洞石墙 → 12:00 烤鲅鱼 → 14:00 韩服秀 → 15:15 西村 → 17:00 阶梯家','view runway poets stairs'],
+['12:10 中央洞鳕鱼汤 → 14:15 没云台 → 16:40 多大浦 → 18:40 烤鱼 → 20:00 光复路','cape lights'],
+['10:00 F1963 → 13:35 民乐海岸 → 17:30 熟成大鰤鱼 → 19:30 SOL 看桥','factory millac yellow sol']]},
+{title:'市场与海崖',note:'爱逛爱走 · 体力好',ico:'walk',best:'从望远面摊吃起，走长林渔港和二妓台两条长线。',trade:'连走两天海岸，放弃贞洞与钢厂。务必在去釜山前看风浪，若只想走一天，4 日改回没云台，5 日保留海崖。',cost:'两条步道共 11.5 公里',rows:[
+['16:30 南大门炖带鱼 → 18:15 光化门 → 19:15 清溪川，周六先确认鱼巷开门','galchi gate lantern'],
+['10:00 望远小吃 → 12:15 回城 → 14:00 韩服秀 → 15:15 西村 → 17:00 阶梯家','mang runway poets stairs'],
+['12:00 中央洞简餐 → 13:45 新平洞起步 → 长林浦口 → 16:45 多大浦 → 18:40 札嘎其烤鱼','port cape'],
+['09:30 五六岛 → 12:30 东生末 → 13:15 高麻鳕鱼汤 → 海边休息 → 17:30 民乐厚切 → 广安夜行','hike millac thick night']]},
+{title:'少走路看海',note:'轻松 · 拍照坐车',ico:'waves',best:'铜钱拼便当、松岛缆车、四人一车的海岸胶囊。',trade:'四人两项合计约 ₩136,000，透明底再加 ₩20,000。少走山路，多花候车时间。大风停运时用宝水洞和 F1963 替换。',cost:'四人交通体验约 ₩136,000 起',rows:[
+['15:00 西村入住休息 → 17:00 光化门烤鱼 → 18:15 城门投影 → 岸上看灯后早归','gate lantern'],
+['11:15 通仁市场拼便当 → 13:35 草坪等走秀 → 15:15 李箱之家 → 西村吃荞麦饺子锅','tong runway poets'],
+['12:10 鳕鱼汤 → 14:00 松岛缆车往返 → 海边咖啡 → 18:00 札嘎其烤鱼 → 19:30 光复路','cable lights books'],
+['11:00 青沙浦天空胶囊 → 尾浦午饭 → 15:00 去广安里 → 17:30 薄切鰤鱼或熟食 → 19:30 SOL','capsule thin sol']]}
+]
+const themes={'冬季活动':'star','街区漫步':'gate','海岸徒步':'walk','轻松看海':'waves','海鲜小吃':'fish','桥景酒吧':'glass'}
+const presets=[
+['周日逛哪个市场','mang','tong'],['抵达釜山当天下午','cape','cable'],['两条长步道','port','hike'],['鰤鱼怎么吃','yellow','thick'],['桥景酒吧','sol','night']
+]
+const ideaCount=Object.keys(ideas).length
+const planLetter=i=>'ABC'[i]
+const guideSlug=i=>['guide','guide-b','guide-c'][i]
+const zone=d=>d<4?'首尔':'釜山'
+const showIdeas=(label,key='all',style='pill')=>'<button class="'+style+'" data-library="'+key+'">'+label+icon('arrow')+'</button>'
+const returnDay='07:00 早餐 → 08:10 约车 → 09:45 前到金海国际机场 → 12:45 飞北京首都'
+const commonPlan='1 月 2 日北京首都飞首尔，西村住两晚。4 日早班 KTX 去釜山，住釜山站旁两晚。'
+function planDetails(i){
+ const p=plans[i]
+ return '<div class="summary-line"><b>方案 '+planLetter(i)+' · '+p.title+'</b><p>'+p.trade+'</p><button class="small-link" data-summary="'+i+'">'+icon('copy')+'复制行程</button></div><ol class="planrows">'+list([...p.rows,[returnDay,'']].map(([row,keys],j)=>'<li><div><b>1/'+(2+j)+'</b> '+dates[j]+'</div><span>'+row+'</span>'+(keys?showIdeas('看这天玩法',keys,'small-link'):next('day5','返程细节','small-link'))+'</li>'))+'</ol><div class="planfoot"><span class="dim">「每日行程」按 A 方案展开，另有晚到和风雪备选。航班、列车为找票参考。</span>'+next('day1','查看逐日时间轴','small-link')+'</div>'
+}
+function guide(){
+ return '<section class="page guidepage"><div class="headline">'+desc('TRIP PLANNER　/　01','五天四夜，三种走法',commonPlan)+'<div class="actions">'+next('day1','每日行程','pill')+showIdeas('浏览 '+ideaCount+' 种玩法','all','go')+'</div></div><div class="planoptions">'+list(plans.map((p,i)=>'<button class="planbtn" data-plan="'+i+'" aria-pressed="'+(i===activePlan)+'"><span class="pmeta">'+icon(p.ico)+'<b>'+planLetter(i)+'</b> '+p.note+'<i></i></span><strong>'+p.title+'</strong><span class="pintro">'+p.best+'</span><span class="pcost">'+p.cost+'</span></button>'))+'</div><div id="scheme" class="card">'+planDetails(activePlan)+'</div></section>'+library()
+}
+const presetButtons=()=>'<div class="quick">'+list(presets.map(([label,a,b])=>'<button class="pill" data-pair="'+a+' '+b+'">'+label+icon('arrow')+'</button>'))+'</div>'
+let activePlan=0,chosen=[],selection='all',area='全部',topic='全部',brief=false
+const chip=(kind,key,title,on)=>'<button data-'+kind+'="'+key+'" aria-pressed="'+on+'">'+title+'</button>'
+function library(){
+ return '<section id="library" class="page"><div class="headline">'+desc('FIELD NOTES　/　02','玩法对比','先看一组常见选择，或在下方任选两项并排比较。')+'<button class="small-link" data-nav="'+guideSlug(activePlan)+'">回到三套路线 '+icon('arrow')+'</button></div>'+presetButtons()+'<div class="sourceline"><b>查阅于 2026.12.17</b>　时段为建议到访时间，费用按四人合计，标注「预留」的为估算。小红书日期为 2026 年发布日，个别体验只作参考，活动以主办方公告为准。'+details('如何看实访和价格','点击卡片下方链接查看现场笔记。小红书可能要求登录或在应用内打开，可搜索地点加链接中的关键词。Polle 数字为查阅时的韩国用户评分分布。餐价不含临时加菜和酒水，游览费用不含市内接驳。周末排队、潮位和步道管制请当天确认。 '+link('小红书','https://www.xiaohongshu.com/explore')+' '+link('韩国气象厅',src.weather))+'</div><div id="finder">'+filterPanel()+'</div><div id="basket" hidden></div></section>'
+}
+function filterPanel(){
+ const subset=selection==='all'?Object.keys(ideas):selection.split(' ')
+ const matches=subset.filter(k=>{const t=ideas[k];return (area==='全部'||area===zone(t.d))&&(topic==='全部'||topic===t.cat)&&(!brief||['gate','lantern','galchi','ice','tong','runway','poets','lights','yellow','thick','thin','sol','night'].includes(k))})
+ const subsetDays=[...new Set(subset.map(k=>ideas[k].d))]
+ const head=selection==='all'?'':'<div class="subset"><b>1 月 '+subsetDays.join('、')+' 日 · '+zone(ideas[subset[0]].d)+'选项</b>'+chip('clear','1','查看全部 '+ideaCount+' 项',false)+'</div>'
+ return head+'<div class="filterrow"><div class="filterset" aria-label="城市">'+list(['全部','首尔','釜山'].map(s=>chip('area',s,s==='全部'?'两座城市':s,s===area)))+'</div><div class="filterset" aria-label="主题">'+list(['全部',...Object.keys(themes)].map(s=>chip('topic',s,s==='全部'?'全部主题':s,s===topic)))+'</div></div><div class="matching"><b aria-live="polite">'+matches.length+' 项玩法</b><span>点「加入对比」挑两项</span>'+chip('brief','1','约 90 分钟内',brief)+'</div><div class="tiles ideas">'+(matches.length?list(matches.map(ideaCard)):'<div class="card box">当前条件下没有合适的玩法。<button class="small-link" data-clear>清除筛选 '+icon('arrow')+'</button></div>')+'</div>'
+}
+function ideaCard(k){
+ const t=ideas[k]
+ return '<article class="card box idea"><div class="item-head"><div><div class="over">'+zone(t.d)+' · 01.0'+t.d+' / '+t.cat+'</div><h3>'+t.name+'</h3></div>'+icon(themes[t.cat])+'</div><div class="tags">'+tag(t.time,'cool')+tag(t.length,'cool')+tag(t.cost)+'</div><div class="pros"><b>亮点</b><p>'+t.plus+'</p><b>取舍</b><p>'+t.minus+'</p></div><div class="voices"><b>口碑与依据</b> '+t.voice+'</div>'+details('怎么走，临时怎么换',t.how)+'<div class="refs">'+actions(...t.refs)+'</div><div class="ideafoot">'+maplink(t.ko,0,'地图')+copy(t.ko)+(k==='cape'?next('trail','徒步','small-link'):'')+chip('pick',k,chosen.includes(k)?'已加入 ✓':'＋ 加入对比',chosen.includes(k))+'</div></article>'
+}
+function updateBasket(){
+ const box=$('#basket')
+ if(!box)return
+ box.hidden=!chosen.length
+ box.innerHTML=chosen.length?'<span>'+chosen.map(k=>ideas[k].name).join('　/　')+'</span><button data-empty>清空</button>'+(chosen.length===2?'<button class="go" data-pair="'+chosen.join(' ')+'">并排对比 '+icon('arrow')+'</button>':'<b>再选 1 项</b>'):''
+ $$('[data-pick]').forEach(el=>{const active=chosen.includes(el.dataset.pick);el.setAttribute('aria-pressed',active);el.textContent=active?'已加入 ✓':'＋ 加入对比'})
+}
+const paths={'cape hike':'想看日落，留没云台。更想看浪打在岩壁上，选二妓台。两条都走就把 5 日下午留给咖啡馆。','thick thin':'看重鱼肉口感选民乐厚切，想看海配辣鱼汤再问真味的窗位。两家都先问当日来货和总价。','mang tong':'想沿途多吃几样，选望远。想晚起、下午准时到光化门，选通仁。','cape cable':'我会优先留没云台。若午饭后有人想少走，天气又允许缆车运营，改松岛。','port hike':'只走一条，我选二妓台看海崖。更爱拍渔港和落日，选长林浦口。','yellow thick':'四人同桌和价格确定性优先，先约具明爱。想吃厚切，问清民乐当日来货和四人价再换。','sol night':'想看桥、吃过饭只喝一杯，先问 SOL。想聊久一点、吃点韩式下酒菜，选广安夜行。'}
+function comparePair(pair){
+ const keys=pair.split(' '),items=keys.map(k=>ideas[k]),modal=$('#compare')
+ const rows=[['建议时间',t=>'1/'+t.d+' · '+t.time+'<br>'+t.length],['四人费用',t=>t.cost],['玩法亮点',t=>t.plus],['主要取舍',t=>t.minus],['口碑与依据',t=>t.voice],['动线与替换',t=>t.how],['查证与导航',t=>actions(maplink(t.ko),...t.refs)]]
+ const analysis=paths[pair]||paths[[...keys].reverse().join(' ')]
+ modal.innerHTML='<div class="heading"><h2 id="compare-title">两项玩法对比</h2><button data-dismiss aria-label="关闭对比">'+icon('close')+'</button></div>'+(analysis?'<p class="verdict">'+analysis+'</p>':'')+'<div class="pairnames">'+list(items.map(t=>'<b>'+t.name+'</b>'))+'</div>'+list(rows.map(([title,fn])=>'<div class="pairlabel">'+title+'</div><div class="pairrow">'+list(items.map(t=>'<div>'+fn(t)+'</div>'))+'</div>'))+'<button class="pill" data-dismiss>返回玩法库</button>'
+ modal.showModal();modal.scrollTop=0
+}
+function setLibrary(key){
+ selection=key;area=topic='全部';brief=false
+}
+function showLibrary(key){
+ setLibrary(key)
+ if(current==='guide'){ $('#finder').innerHTML=filterPanel();updateBasket();$(key==='all'?'#library':'#finder').scrollIntoView() }
+ else location.hash='ideas'
+}
+function guideClick(b){
+ const d=b.dataset
+ if(d.plan!==undefined){
+   activePlan=Number(d.plan)
+   $$('[data-plan]').forEach((p,i)=>p.setAttribute('aria-pressed',activePlan===i))
+   $('#scheme').innerHTML=planDetails(activePlan)
+   $('#library [data-nav]').dataset.nav=guideSlug(activePlan)
+   history.replaceState(null,'','#'+guideSlug(activePlan))
+ }else if(d.summary!==undefined){
+   const i=Number(d.summary),p=plans[i]
+   copyText(['萌杰博原 · 2027.1.2–6 · '+planLetter(i)+' '+p.title,commonPlan,...[...p.rows,[returnDay]].map(([s],j)=>'1/'+(j+2)+' '+s),p.trade,'https://garios2.github.io/korea-winter/#'+guideSlug(i)].join('\n'),'已复制整套行程及分享链接')
+ }else if(d.library)showLibrary(d.library)
+ else if(d.area||d.topic||'brief' in d||'clear' in d){
+   if(d.area){area=d.area;selection='all'}
+   if(d.topic){topic=d.topic;selection='all'}
+   if('brief' in d)brief=!brief
+   if('clear' in d)setLibrary('all')
+   $('#finder').innerHTML=filterPanel();updateBasket()
+   if($('#finder').getBoundingClientRect().top<90)$('#finder').scrollIntoView()
+ }else if(d.pick||'empty' in d){
+   if(!d.pick)chosen=[]
+   else if(chosen.includes(d.pick))chosen=chosen.filter(k=>k!==d.pick)
+   else if(chosen.length===2){toast('已选两项，请先移除一项或清空');return}
+   else chosen.push(d.pick)
+   updateBasket()
+ }else if(d.pair)comparePair(d.pair)
+ else if('dismiss' in d)$('#compare').close()
+}
 
 const tasks=['先确认护照有效期、签证或适用入境资格','按 PEK 去程、PUS 回程核实航班，预订机票','订两地三卧整套各两晚，确认三卧都开放、供暖及四个箱子寄存','买 1 月 4 日早班 KTX 四座，尽量同排，预约去车站和机场的大车','预约 1 月 5 日广安里大鰤鱼四人桌，确认当日来货','准备网络、韩元、交通卡和 220V 双圆脚转换插头','如需申报，12 月 31 日或 1 月 1 日填官方电子入境卡','出发前复查天气、步道、店休，保存离线手帖和票据']
 const panel=$('#checklist'),storageKey='korea-2027-list'
@@ -437,22 +775,24 @@ refresh();panel.showModal()
 }
 let timer
 function toast(t){clearTimeout(timer);$('#toast').textContent=t;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,2600)}
-async function copyText(t){
-try{await navigator.clipboard.writeText(t);toast('已复制 · '+t)}catch{let area=document.createElement('textarea');area.value=t;area.style='position:fixed;top:0;left:-300px';document.body.append(area);area.select();let ok=false;try{ok=document.execCommand('copy')}catch{}area.remove();if(ok)toast('已复制 · '+t);else window.prompt('长按或选中复制',t)}
+async function copyText(t,message){
+try{await navigator.clipboard.writeText(t);toast(message||'已复制 · '+t)}catch{let area=document.createElement('textarea');area.value=t;area.style='position:fixed;top:0;left:-300px';document.body.append(area);area.select();let ok=false;try{ok=document.execCommand('copy')}catch{}area.remove();if(ok)toast(message||'已复制 · '+t);else window.prompt('长按或选中复制',t)}
 }
 const content=$('#content')
 let current='day1',lastDay=0,foodFilter=0
-const view=()=>location.hash.slice(1).match(/^(day[1-5]|food|trail|stay|tips)$/)?.[0]||'day1'
+const view=()=>location.hash.slice(1).match(/^(day[1-5]|food|trail|stay|tips)$/)?.[0]||'guide'
 function draw(){
 current=view()
+if(current==='guide' && location.hash!=='#ideas') activePlan=Math.max(0,['#guide','#guide-b','#guide-c'].indexOf(location.hash))
 const isDay=current.startsWith('day')
 if(isDay)lastDay=Number(current[3])-1
-$('.menu').innerHTML=nav('day'+(lastDay+1),'每日行程')+nav('food','美食与酒吧')+nav('trail','海岸徒步')+nav('stay','四人住宿')+nav('tips','交通预算')
+$('.menu').innerHTML=nav('guide','玩法对比')+nav('day'+(lastDay+1),'每日行程')+nav('food','美食酒吧')+nav('trail','海岸徒步')+nav('stay','四人住宿')+nav('tips','交通预算')
 $('.menu [data-nav="'+current+'"]').setAttribute('aria-current','page')
-content.innerHTML=isDay?day(lastDay):current==='food'?food(foodFilter):current==='trail'?trail():current==='stay'?stays():tips()
+content.innerHTML=current==='guide'?guide():isDay?day(lastDay):current==='food'?food(foodFilter):current==='trail'?trail():current==='stay'?stays():tips()
+if(current==='guide')updateBasket()
 if(current==='tips')compute()
 }
-function reveal(){const y=content.getBoundingClientRect().top;if(y<0||innerWidth<781)content.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
+function reveal(){if(location.hash==='#ideas'&&$('#library')){$(selection==='all'?'#library':'#finder').scrollIntoView();return}const y=content.getBoundingClientRect().top;if(y<0||innerWidth<781)content.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
 window.addEventListener('hashchange',()=>{draw();reveal()})
 const original='<!doctype html>\n'+document.documentElement.outerHTML
 document.addEventListener('click',e=>{
@@ -462,6 +802,10 @@ const data=b.dataset
 if('stay' in data){choose(+data.stay);return}
 if(data.nav){
  if(panel.open)panel.close()
+ if(current==='guide' && (data.nav==='guide'||data.nav===guideSlug(activePlan))){
+   if(location.hash==='#ideas')history.replaceState(null,'','#'+guideSlug(activePlan))
+   content.scrollIntoView({block:'start'});return
+ }
  if(data.nav===current){reveal();return}
  location.hash=data.nav
 }else if(b.id==='check'||'check' in data)checklist()
@@ -472,8 +816,8 @@ else if('filter' in data){foodFilter=+data.filter;draw();$('.switch [data-filter
 else if('alt' in data){altDays[lastDay]=data.alt==='1';draw();$('.switch [data-alt="'+data.alt+'"]').focus({preventScroll:true})}
 else if(b.id==='offline'){
  const url=URL.createObjectURL(new Blob([original],{type:'text/html;charset=utf-8'}))
- const a=document.createElement('a');a.href=url;a.download='首尔到釜山-冬日旅行手帖.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)
-}
+ const a=document.createElement('a');a.href=url;a.download='萌杰博原-首尔到釜山.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)
+}else guideClick(b)
 })
 document.addEventListener('input',e=>{
 const el=e.target
@@ -481,6 +825,7 @@ if(el.closest('.calc'))compute()
 if('task' in el.dataset){done[+el.dataset.task]=el.checked;mem();refresh()}
 })
 draw();refresh()
+if(location.hash==='#ideas')requestAnimationFrame(reveal)
 
 </script>
 </body></html>
